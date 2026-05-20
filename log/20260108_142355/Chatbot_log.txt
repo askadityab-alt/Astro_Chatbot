@@ -1,0 +1,25 @@
+=== ASTRO CHATBOT SESSION LOG ===
+Session ID: 20260108_142355
+Start Time: 2026-01-08 14:23:55
+==================================================
+
+[2026-01-08 14:23:55] System: Session started
+[2026-01-08 14:24:09] User: Will I get a promotion in my career next month?
+[2026-01-08 14:24:09] Bot: I've detected this relates to **D-10 (D-10)**.
+You're asking about the period from **February 01 to February 28, 2026**.
+
+**Rashi Chart Analysis:**
+✓ Chart data loaded successfully
+✓ 2016 D1 rules available
+✓ 9 planetary placements matched with rules
+✓ 0 placements relevant to your domain
+
+**Bhava Chart Analysis:**
+✓ Bhava chart data loaded successfully
+✓ 168 Bhava Chalit rules available
+✓ 18 planetary placements in bhavas matched
+✓ 18 placements relevant to your domain
+
+**Astrological Guidance:**
+
+Mars' energy brings initiative and courage to this situation. The time is right for taking action.

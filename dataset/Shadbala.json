@@ -1,0 +1,227 @@
+[
+  {
+    "id": 1,
+    "rule": "Sun Shadbala 0-4.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Very weak.\n\nEffect:\nPlanet struggles to give results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 2,
+    "rule": "Sun Shadbala 5-5.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Weak.\n\nEffect:\nPlanet struggles to give results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 3,
+    "rule": "Sun Shadbala 6-6.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Adequate.\n\nEffect:\nPlanet gives moderate results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 4,
+    "rule": "Sun Shadbala 7-8.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Strong.\n\nEffect:\nPlanet gives strong, authoritative results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 5,
+    "rule": "Sun Shadbala 9-99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Very strong.\n\nEffect:\nPlanet gives strong, authoritative results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 6,
+    "rule": "Moon Shadbala 0-4.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Very weak.\n\nEffect:\nPlanet struggles to give results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 7,
+    "rule": "Moon Shadbala 5-5.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Weak.\n\nEffect:\nPlanet struggles to give results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 8,
+    "rule": "Moon Shadbala 6-6.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Adequate.\n\nEffect:\nPlanet gives moderate results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 9,
+    "rule": "Moon Shadbala 7-8.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Strong.\n\nEffect:\nPlanet gives strong, authoritative results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 10,
+    "rule": "Moon Shadbala 9-99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Very strong.\n\nEffect:\nPlanet gives strong, authoritative results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 11,
+    "rule": "Mars Shadbala 0-4.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Very weak.\n\nEffect:\nPlanet struggles to give results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 12,
+    "rule": "Mars Shadbala 5-5.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Weak.\n\nEffect:\nPlanet struggles to give results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 13,
+    "rule": "Mars Shadbala 6-6.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Adequate.\n\nEffect:\nPlanet gives moderate results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 14,
+    "rule": "Mars Shadbala 7-8.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Strong.\n\nEffect:\nPlanet gives strong, authoritative results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 15,
+    "rule": "Mars Shadbala 9-99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Very strong.\n\nEffect:\nPlanet gives strong, authoritative results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 16,
+    "rule": "Mercury Shadbala 0-4.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Very weak.\n\nEffect:\nPlanet struggles to give results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 17,
+    "rule": "Mercury Shadbala 5-5.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Weak.\n\nEffect:\nPlanet struggles to give results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 18,
+    "rule": "Mercury Shadbala 6-6.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Adequate.\n\nEffect:\nPlanet gives moderate results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 19,
+    "rule": "Mercury Shadbala 7-8.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Strong.\n\nEffect:\nPlanet gives strong, authoritative results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 20,
+    "rule": "Mercury Shadbala 9-99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Very strong.\n\nEffect:\nPlanet gives strong, authoritative results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 21,
+    "rule": "Jupiter Shadbala 0-4.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Very weak.\n\nEffect:\nPlanet struggles to give results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 22,
+    "rule": "Jupiter Shadbala 5-5.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Weak.\n\nEffect:\nPlanet struggles to give results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 23,
+    "rule": "Jupiter Shadbala 6-6.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Adequate.\n\nEffect:\nPlanet gives moderate results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 24,
+    "rule": "Jupiter Shadbala 7-8.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Strong.\n\nEffect:\nPlanet gives strong, authoritative results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 25,
+    "rule": "Jupiter Shadbala 9-99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Very strong.\n\nEffect:\nPlanet gives strong, authoritative results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 26,
+    "rule": "Venus Shadbala 0-4.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Very weak.\n\nEffect:\nPlanet struggles to give results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 27,
+    "rule": "Venus Shadbala 5-5.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Weak.\n\nEffect:\nPlanet struggles to give results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 28,
+    "rule": "Venus Shadbala 6-6.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Adequate.\n\nEffect:\nPlanet gives moderate results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 29,
+    "rule": "Venus Shadbala 7-8.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Strong.\n\nEffect:\nPlanet gives strong, authoritative results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 30,
+    "rule": "Venus Shadbala 9-99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Very strong.\n\nEffect:\nPlanet gives strong, authoritative results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 31,
+    "rule": "Saturn Shadbala 0-4.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Very weak.\n\nEffect:\nPlanet struggles to give results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 32,
+    "rule": "Saturn Shadbala 5-5.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Weak.\n\nEffect:\nPlanet struggles to give results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 33,
+    "rule": "Saturn Shadbala 6-6.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Adequate.\n\nEffect:\nPlanet gives moderate results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 34,
+    "rule": "Saturn Shadbala 7-8.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Strong.\n\nEffect:\nPlanet gives strong, authoritative results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 35,
+    "rule": "Saturn Shadbala 9-99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Very strong.\n\nEffect:\nPlanet gives strong, authoritative results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 36,
+    "rule": "Rahu Shadbala 0-4.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Very weak.\n\nEffect:\nPlanet struggles to give results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 37,
+    "rule": "Rahu Shadbala 5-5.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Weak.\n\nEffect:\nPlanet struggles to give results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 38,
+    "rule": "Rahu Shadbala 6-6.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Adequate.\n\nEffect:\nPlanet gives moderate results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 39,
+    "rule": "Rahu Shadbala 7-8.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Strong.\n\nEffect:\nPlanet gives strong, authoritative results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 40,
+    "rule": "Rahu Shadbala 9-99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Very strong.\n\nEffect:\nPlanet gives strong, authoritative results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 41,
+    "rule": "Ketu Shadbala 0-4.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Very weak.\n\nEffect:\nPlanet struggles to give results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 42,
+    "rule": "Ketu Shadbala 5-5.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Weak.\n\nEffect:\nPlanet struggles to give results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 43,
+    "rule": "Ketu Shadbala 6-6.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Adequate.\n\nEffect:\nPlanet gives moderate results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 44,
+    "rule": "Ketu Shadbala 7-8.99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Strong.\n\nEffect:\nPlanet gives strong, authoritative results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  },
+  {
+    "id": 45,
+    "rule": "Ketu Shadbala 9-99 Rupas",
+    "effect": "Shadbala measures intrinsic planetary strength.\n\nStrength Level: Very strong.\n\nEffect:\nPlanet gives strong, authoritative results.\n\nDasha Rule (Mandatory):\nA planet with high Shadbala will give strong and timely results in its Mahadasha or Antardasha even if sign placement is weak."
+  }
+]

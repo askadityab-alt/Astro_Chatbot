@@ -1,0 +1,1191 @@
+[
+  {
+    "id": 1,
+    "rule": "Vishkumbha",
+    "effect": {
+      "general_effect": "Vishkumbha influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 2,
+    "rule": "Preeti",
+    "effect": {
+      "general_effect": "Preeti influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 3,
+    "rule": "Ayushman",
+    "effect": {
+      "general_effect": "Ayushman influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 4,
+    "rule": "Saubhagya",
+    "effect": {
+      "general_effect": "Saubhagya influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 5,
+    "rule": "Shobhana",
+    "effect": {
+      "general_effect": "Shobhana influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 6,
+    "rule": "Atiganda",
+    "effect": {
+      "general_effect": "Atiganda influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 7,
+    "rule": "Sukarma",
+    "effect": {
+      "general_effect": "Sukarma influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 8,
+    "rule": "Dhriti",
+    "effect": {
+      "general_effect": "Dhriti influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 9,
+    "rule": "Shoola",
+    "effect": {
+      "general_effect": "Shoola influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 10,
+    "rule": "Ganda",
+    "effect": {
+      "general_effect": "Ganda influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 11,
+    "rule": "Vriddhi",
+    "effect": {
+      "general_effect": "Vriddhi influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 12,
+    "rule": "Dhruva",
+    "effect": {
+      "general_effect": "Dhruva influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 13,
+    "rule": "Vyaghata",
+    "effect": {
+      "general_effect": "Vyaghata influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 14,
+    "rule": "Harshana",
+    "effect": {
+      "general_effect": "Harshana influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 15,
+    "rule": "Vajra",
+    "effect": {
+      "general_effect": "Vajra influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 16,
+    "rule": "Siddhi",
+    "effect": {
+      "general_effect": "Siddhi influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 17,
+    "rule": "Vyatipata",
+    "effect": {
+      "general_effect": "Vyatipata influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 18,
+    "rule": "Variyana",
+    "effect": {
+      "general_effect": "Variyana influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 19,
+    "rule": "Parigha",
+    "effect": {
+      "general_effect": "Parigha influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 20,
+    "rule": "Shiva",
+    "effect": {
+      "general_effect": "Shiva influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 21,
+    "rule": "Siddha",
+    "effect": {
+      "general_effect": "Siddha influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 22,
+    "rule": "Sadhya",
+    "effect": {
+      "general_effect": "Sadhya influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 23,
+    "rule": "Shubha",
+    "effect": {
+      "general_effect": "Shubha influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 24,
+    "rule": "Shukla",
+    "effect": {
+      "general_effect": "Shukla influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 25,
+    "rule": "Brahma",
+    "effect": {
+      "general_effect": "Brahma influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 26,
+    "rule": "Indra",
+    "effect": {
+      "general_effect": "Indra influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 27,
+    "rule": "Vaidhriti",
+    "effect": {
+      "general_effect": "Vaidhriti influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 28,
+    "rule": "Raja Yoga",
+    "effect": {
+      "general_effect": "Raja Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Planets forming the yoga"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 29,
+    "rule": "Maha Raja Yoga",
+    "effect": {
+      "general_effect": "Maha Raja Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Planets forming the yoga"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 30,
+    "rule": "Dhana Yoga",
+    "effect": {
+      "general_effect": "Dhana Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Planets forming the yoga"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 31,
+    "rule": "Adhi Yoga",
+    "effect": {
+      "general_effect": "Adhi Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Planets forming the yoga"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 32,
+    "rule": "Gajakesari Yoga",
+    "effect": {
+      "general_effect": "Gajakesari Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Jupiter",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 33,
+    "rule": "Pancha Mahapurusha Yoga",
+    "effect": {
+      "general_effect": "Pancha Mahapurusha Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Mars",
+        "Mercury",
+        "Jupiter",
+        "Venus",
+        "Saturn"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 34,
+    "rule": "Ruchaka Yoga",
+    "effect": {
+      "general_effect": "Ruchaka Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Mars"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 35,
+    "rule": "Bhadra Yoga",
+    "effect": {
+      "general_effect": "Bhadra Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Mercury"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 36,
+    "rule": "Hamsa Yoga",
+    "effect": {
+      "general_effect": "Hamsa Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Jupiter"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 37,
+    "rule": "Malavya Yoga",
+    "effect": {
+      "general_effect": "Malavya Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Venus"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 38,
+    "rule": "Shasha Yoga",
+    "effect": {
+      "general_effect": "Shasha Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Saturn"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 39,
+    "rule": "Neecha Bhanga Raja Yoga",
+    "effect": {
+      "general_effect": "Neecha Bhanga Raja Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Planets forming the yoga"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 40,
+    "rule": "Viparita Raja Yoga",
+    "effect": {
+      "general_effect": "Viparita Raja Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Planets forming the yoga"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 41,
+    "rule": "Chandra Yoga",
+    "effect": {
+      "general_effect": "Chandra Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 42,
+    "rule": "Ravi Yoga",
+    "effect": {
+      "general_effect": "Ravi Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 43,
+    "rule": "Kemadruma Yoga",
+    "effect": {
+      "general_effect": "Kemadruma Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 44,
+    "rule": "Vesi Yoga",
+    "effect": {
+      "general_effect": "Vesi Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 45,
+    "rule": "Vasi Yoga",
+    "effect": {
+      "general_effect": "Vasi Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 46,
+    "rule": "Ubhayachari Yoga",
+    "effect": {
+      "general_effect": "Ubhayachari Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 47,
+    "rule": "Amala Yoga",
+    "effect": {
+      "general_effect": "Amala Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 48,
+    "rule": "Parivartana Yoga",
+    "effect": {
+      "general_effect": "Parivartana Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Planet A",
+        "Planet B"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 49,
+    "rule": "Lakshmi Yoga",
+    "effect": {
+      "general_effect": "Lakshmi Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 50,
+    "rule": "Saraswati Yoga",
+    "effect": {
+      "general_effect": "Saraswati Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 51,
+    "rule": "Vasumati Yoga",
+    "effect": {
+      "general_effect": "Vasumati Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 52,
+    "rule": "Sunapha Yoga",
+    "effect": {
+      "general_effect": "Sunapha Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 53,
+    "rule": "Anapha Yoga",
+    "effect": {
+      "general_effect": "Anapha Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 54,
+    "rule": "Durudhara Yoga",
+    "effect": {
+      "general_effect": "Durudhara Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 55,
+    "rule": "Chatussagara Yoga",
+    "effect": {
+      "general_effect": "Chatussagara Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 56,
+    "rule": "Kahala Yoga",
+    "effect": {
+      "general_effect": "Kahala Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 57,
+    "rule": "Budhaditya Yoga",
+    "effect": {
+      "general_effect": "Budhaditya Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Mercury"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 58,
+    "rule": "Akriti Yoga",
+    "effect": {
+      "general_effect": "Akriti Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 59,
+    "rule": "Sankhya Yoga",
+    "effect": {
+      "general_effect": "Sankhya Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 60,
+    "rule": "Dala Yoga",
+    "effect": {
+      "general_effect": "Dala Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 61,
+    "rule": "Yuga Yoga",
+    "effect": {
+      "general_effect": "Yuga Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 62,
+    "rule": "Kendra Yoga",
+    "effect": {
+      "general_effect": "Kendra Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  },
+  {
+    "id": 63,
+    "rule": "Trikona Yoga",
+    "effect": {
+      "general_effect": "Trikona Yoga influences the overall life pattern by modifying planetary and house significations according to its formation.",
+      "vertical_specific_effects": {
+        "career": "Affects rise, authority, recognition, or stability.",
+        "wealth": "Influences gains, accumulation, or flow of resources.",
+        "marriage": "Colors harmony, support, and karmic tone of relationships.",
+        "health": "Impacts vitality, resilience, or stress.",
+        "spiritual": "Shapes dharma, wisdom, and karmic learning."
+      },
+      "activating_dashas": [
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This yoga gives results primarily during the Mahadasha or Antardasha of the planets listed in activating_dashas. Strength (Shadbala), house support (Bhava Bala), and Ashtakavarga modify intensity."
+    }
+  }
+]

@@ -1,0 +1,22 @@
+@"
+# Environment variables
+.env
+*.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+
+# Node.js
+node_modules/
+npm-debug.log
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+"@ | Out-File -FilePath .gitignore -Encoding UTF8

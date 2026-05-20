@@ -1,0 +1,287 @@
+[
+  {
+    "id": 1,
+    "rule": "Manglik Dosha",
+    "effect": {
+      "general_effect": "Manglik Dosha represents a karmic imbalance that can obstruct smooth manifestation of results.",
+      "vertical_specific_effects": {
+        "career": "Delays, obstacles, or instability.",
+        "wealth": "Blockages or slow accumulation.",
+        "marriage": "Delay, strain, or karmic testing.",
+        "health": "Chronic or recurring issues.",
+        "spiritual": "Strong karmic lessons requiring discipline."
+      },
+      "activating_dashas": [
+        "Mars"
+      ],
+      "activation_rule": "This dosha manifests strongly during Mahadasha or Antardasha of the planets listed in activating_dashas. Severity depends on planetary strength, house involvement, and mitigating factors."
+    }
+  },
+  {
+    "id": 2,
+    "rule": "Kala Sarpa Dosha",
+    "effect": {
+      "general_effect": "Kala Sarpa Dosha represents a karmic imbalance that can obstruct smooth manifestation of results.",
+      "vertical_specific_effects": {
+        "career": "Delays, obstacles, or instability.",
+        "wealth": "Blockages or slow accumulation.",
+        "marriage": "Delay, strain, or karmic testing.",
+        "health": "Chronic or recurring issues.",
+        "spiritual": "Strong karmic lessons requiring discipline."
+      },
+      "activating_dashas": [
+        "Rahu",
+        "Ketu"
+      ],
+      "activation_rule": "This dosha manifests strongly during Mahadasha or Antardasha of the planets listed in activating_dashas. Severity depends on planetary strength, house involvement, and mitigating factors."
+    }
+  },
+  {
+    "id": 3,
+    "rule": "Pitra Dosha",
+    "effect": {
+      "general_effect": "Pitra Dosha represents a karmic imbalance that can obstruct smooth manifestation of results.",
+      "vertical_specific_effects": {
+        "career": "Delays, obstacles, or instability.",
+        "wealth": "Blockages or slow accumulation.",
+        "marriage": "Delay, strain, or karmic testing.",
+        "health": "Chronic or recurring issues.",
+        "spiritual": "Strong karmic lessons requiring discipline."
+      },
+      "activating_dashas": [
+        "Sun",
+        "9th lord"
+      ],
+      "activation_rule": "This dosha manifests strongly during Mahadasha or Antardasha of the planets listed in activating_dashas. Severity depends on planetary strength, house involvement, and mitigating factors."
+    }
+  },
+  {
+    "id": 4,
+    "rule": "Nadi Dosha",
+    "effect": {
+      "general_effect": "Nadi Dosha represents a karmic imbalance that can obstruct smooth manifestation of results.",
+      "vertical_specific_effects": {
+        "career": "Delays, obstacles, or instability.",
+        "wealth": "Blockages or slow accumulation.",
+        "marriage": "Delay, strain, or karmic testing.",
+        "health": "Chronic or recurring issues.",
+        "spiritual": "Strong karmic lessons requiring discipline."
+      },
+      "activating_dashas": [
+        "Jupiter",
+        "Venus"
+      ],
+      "activation_rule": "This dosha manifests strongly during Mahadasha or Antardasha of the planets listed in activating_dashas. Severity depends on planetary strength, house involvement, and mitigating factors."
+    }
+  },
+  {
+    "id": 5,
+    "rule": "Shrapit Dosha",
+    "effect": {
+      "general_effect": "Shrapit Dosha represents a karmic imbalance that can obstruct smooth manifestation of results.",
+      "vertical_specific_effects": {
+        "career": "Delays, obstacles, or instability.",
+        "wealth": "Blockages or slow accumulation.",
+        "marriage": "Delay, strain, or karmic testing.",
+        "health": "Chronic or recurring issues.",
+        "spiritual": "Strong karmic lessons requiring discipline."
+      },
+      "activating_dashas": [
+        "Saturn",
+        "Rahu"
+      ],
+      "activation_rule": "This dosha manifests strongly during Mahadasha or Antardasha of the planets listed in activating_dashas. Severity depends on planetary strength, house involvement, and mitigating factors."
+    }
+  },
+  {
+    "id": 6,
+    "rule": "Grahan Dosha",
+    "effect": {
+      "general_effect": "Grahan Dosha represents a karmic imbalance that can obstruct smooth manifestation of results.",
+      "vertical_specific_effects": {
+        "career": "Delays, obstacles, or instability.",
+        "wealth": "Blockages or slow accumulation.",
+        "marriage": "Delay, strain, or karmic testing.",
+        "health": "Chronic or recurring issues.",
+        "spiritual": "Strong karmic lessons requiring discipline."
+      },
+      "activating_dashas": [
+        "Rahu",
+        "Ketu",
+        "Sun",
+        "Moon"
+      ],
+      "activation_rule": "This dosha manifests strongly during Mahadasha or Antardasha of the planets listed in activating_dashas. Severity depends on planetary strength, house involvement, and mitigating factors."
+    }
+  },
+  {
+    "id": 7,
+    "rule": "Kemadruma Dosha",
+    "effect": {
+      "general_effect": "Kemadruma Dosha represents a karmic imbalance that can obstruct smooth manifestation of results.",
+      "vertical_specific_effects": {
+        "career": "Delays, obstacles, or instability.",
+        "wealth": "Blockages or slow accumulation.",
+        "marriage": "Delay, strain, or karmic testing.",
+        "health": "Chronic or recurring issues.",
+        "spiritual": "Strong karmic lessons requiring discipline."
+      },
+      "activating_dashas": [
+        "Moon"
+      ],
+      "activation_rule": "This dosha manifests strongly during Mahadasha or Antardasha of the planets listed in activating_dashas. Severity depends on planetary strength, house involvement, and mitigating factors."
+    }
+  },
+  {
+    "id": 8,
+    "rule": "Guru Chandal Dosha",
+    "effect": {
+      "general_effect": "Guru Chandal Dosha represents a karmic imbalance that can obstruct smooth manifestation of results.",
+      "vertical_specific_effects": {
+        "career": "Delays, obstacles, or instability.",
+        "wealth": "Blockages or slow accumulation.",
+        "marriage": "Delay, strain, or karmic testing.",
+        "health": "Chronic or recurring issues.",
+        "spiritual": "Strong karmic lessons requiring discipline."
+      },
+      "activating_dashas": [
+        "Jupiter",
+        "Rahu"
+      ],
+      "activation_rule": "This dosha manifests strongly during Mahadasha or Antardasha of the planets listed in activating_dashas. Severity depends on planetary strength, house involvement, and mitigating factors."
+    }
+  },
+  {
+    "id": 9,
+    "rule": "Chandra Chandal Dosha",
+    "effect": {
+      "general_effect": "Chandra Chandal Dosha represents a karmic imbalance that can obstruct smooth manifestation of results.",
+      "vertical_specific_effects": {
+        "career": "Delays, obstacles, or instability.",
+        "wealth": "Blockages or slow accumulation.",
+        "marriage": "Delay, strain, or karmic testing.",
+        "health": "Chronic or recurring issues.",
+        "spiritual": "Strong karmic lessons requiring discipline."
+      },
+      "activating_dashas": [
+        "Moon",
+        "Rahu"
+      ],
+      "activation_rule": "This dosha manifests strongly during Mahadasha or Antardasha of the planets listed in activating_dashas. Severity depends on planetary strength, house involvement, and mitigating factors."
+    }
+  },
+  {
+    "id": 10,
+    "rule": "Angarak Dosha",
+    "effect": {
+      "general_effect": "Angarak Dosha represents a karmic imbalance that can obstruct smooth manifestation of results.",
+      "vertical_specific_effects": {
+        "career": "Delays, obstacles, or instability.",
+        "wealth": "Blockages or slow accumulation.",
+        "marriage": "Delay, strain, or karmic testing.",
+        "health": "Chronic or recurring issues.",
+        "spiritual": "Strong karmic lessons requiring discipline."
+      },
+      "activating_dashas": [
+        "Mars",
+        "Rahu"
+      ],
+      "activation_rule": "This dosha manifests strongly during Mahadasha or Antardasha of the planets listed in activating_dashas. Severity depends on planetary strength, house involvement, and mitigating factors."
+    }
+  },
+  {
+    "id": 11,
+    "rule": "Surya Dosha",
+    "effect": {
+      "general_effect": "Surya Dosha represents a karmic imbalance that can obstruct smooth manifestation of results.",
+      "vertical_specific_effects": {
+        "career": "Delays, obstacles, or instability.",
+        "wealth": "Blockages or slow accumulation.",
+        "marriage": "Delay, strain, or karmic testing.",
+        "health": "Chronic or recurring issues.",
+        "spiritual": "Strong karmic lessons requiring discipline."
+      },
+      "activating_dashas": [
+        "Afflicting planet",
+        "Afflicted house lord"
+      ],
+      "activation_rule": "This dosha manifests strongly during Mahadasha or Antardasha of the planets listed in activating_dashas. Severity depends on planetary strength, house involvement, and mitigating factors."
+    }
+  },
+  {
+    "id": 12,
+    "rule": "Chandra Dosha",
+    "effect": {
+      "general_effect": "Chandra Dosha represents a karmic imbalance that can obstruct smooth manifestation of results.",
+      "vertical_specific_effects": {
+        "career": "Delays, obstacles, or instability.",
+        "wealth": "Blockages or slow accumulation.",
+        "marriage": "Delay, strain, or karmic testing.",
+        "health": "Chronic or recurring issues.",
+        "spiritual": "Strong karmic lessons requiring discipline."
+      },
+      "activating_dashas": [
+        "Afflicting planet",
+        "Afflicted house lord"
+      ],
+      "activation_rule": "This dosha manifests strongly during Mahadasha or Antardasha of the planets listed in activating_dashas. Severity depends on planetary strength, house involvement, and mitigating factors."
+    }
+  },
+  {
+    "id": 13,
+    "rule": "Shani Dosha",
+    "effect": {
+      "general_effect": "Shani Dosha represents a karmic imbalance that can obstruct smooth manifestation of results.",
+      "vertical_specific_effects": {
+        "career": "Delays, obstacles, or instability.",
+        "wealth": "Blockages or slow accumulation.",
+        "marriage": "Delay, strain, or karmic testing.",
+        "health": "Chronic or recurring issues.",
+        "spiritual": "Strong karmic lessons requiring discipline."
+      },
+      "activating_dashas": [
+        "Afflicting planet",
+        "Afflicted house lord"
+      ],
+      "activation_rule": "This dosha manifests strongly during Mahadasha or Antardasha of the planets listed in activating_dashas. Severity depends on planetary strength, house involvement, and mitigating factors."
+    }
+  },
+  {
+    "id": 14,
+    "rule": "Daridra Dosha",
+    "effect": {
+      "general_effect": "Daridra Dosha represents a karmic imbalance that can obstruct smooth manifestation of results.",
+      "vertical_specific_effects": {
+        "career": "Delays, obstacles, or instability.",
+        "wealth": "Blockages or slow accumulation.",
+        "marriage": "Delay, strain, or karmic testing.",
+        "health": "Chronic or recurring issues.",
+        "spiritual": "Strong karmic lessons requiring discipline."
+      },
+      "activating_dashas": [
+        "Afflicting planet",
+        "Afflicted house lord"
+      ],
+      "activation_rule": "This dosha manifests strongly during Mahadasha or Antardasha of the planets listed in activating_dashas. Severity depends on planetary strength, house involvement, and mitigating factors."
+    }
+  },
+  {
+    "id": 15,
+    "rule": "Mrit Dosha",
+    "effect": {
+      "general_effect": "Mrit Dosha represents a karmic imbalance that can obstruct smooth manifestation of results.",
+      "vertical_specific_effects": {
+        "career": "Delays, obstacles, or instability.",
+        "wealth": "Blockages or slow accumulation.",
+        "marriage": "Delay, strain, or karmic testing.",
+        "health": "Chronic or recurring issues.",
+        "spiritual": "Strong karmic lessons requiring discipline."
+      },
+      "activating_dashas": [
+        "Afflicting planet",
+        "Afflicted house lord"
+      ],
+      "activation_rule": "This dosha manifests strongly during Mahadasha or Antardasha of the planets listed in activating_dashas. Severity depends on planetary strength, house involvement, and mitigating factors."
+    }
+  }
+]

@@ -1,0 +1,57 @@
+=== RULE ENGINE LOG ===
+Session ID: 20260108_115445
+Start Time: 2026-01-08 11:54:45
+==================================================
+
+[2026-01-08 11:54:45] Session initialized
+[2026-01-08 11:55:52] Domain detection for question: 'Will I get a promotion in my career next month?'
+  - Detected D-10 (D-10) via keyword: 'career'
+  - Detected D-16 via domain keyword: 'car' -> travel
+Primary domain selected: D-10 - D-10
+
+[2026-01-08 11:55:54] Time window detection for question: 'Will I get a promotion in my career next month?'
+Detected time pattern: 'next month' -> next_month
+Time window: 2026-02-01 to 2026-02-28
+
+[2026-01-08 11:56:23] Domain detection for question: 'What about my health issues in the coming week?'
+  - Detected D-6 (D-6) via keyword: 'issues'
+Primary domain selected: D-6 - D-6
+
+[2026-01-08 11:56:23] Time window detection for question: 'What about my health issues in the coming week?'
+No specific time window detected.
+
+[2026-01-08 11:58:35] Domain detection for question: 'Should I buy property this year?'
+  - Detected D-13 (D-13) via keyword: 'this'
+  - Detected D-14 (D-14) via keyword: 'this'
+  - Detected D-4 via domain keyword: 'property' -> property
+Primary domain selected: D-13 - D-13
+
+[2026-01-08 11:58:35] Time window detection for question: 'Should I buy property this year?'
+Detected time pattern: 'this year' -> this_year
+
+[2026-01-08 11:58:49] Domain detection for question: 'Will I get a promotion in my career next month?'
+  - Detected D-10 (D-10) via keyword: 'career'
+  - Detected D-16 via domain keyword: 'car' -> travel
+Primary domain selected: D-10 - D-10
+
+[2026-01-08 11:58:49] Time window detection for question: 'Will I get a promotion in my career next month?'
+Detected time pattern: 'next month' -> next_month
+Time window: 2026-02-01 to 2026-02-28
+
+[2026-01-08 11:59:25] Domain detection for question: 'How will my marriage life be in 2024?'
+  - Detected D-3 (D-3) via keyword: 'life'
+  - Detected D-8 (D-8) via keyword: 'life'
+  - Detected D-9 (D-9) via keyword: 'marriage'
+  - Detected D-16 (D-16) via keyword: 'life'
+Primary domain selected: D-3 - D-3
+
+[2026-01-08 11:59:25] Time window detection for question: 'How will my marriage life be in 2024?'
+No specific time window detected.
+
+[2026-01-08 11:59:55] Domain detection for question: 'Tell me about my finances on 15th August'
+  - Detected D-2 via domain keyword: 'finance' -> wealth
+Primary domain selected: D-2 - D-2
+
+[2026-01-08 11:59:55] Time window detection for question: 'Tell me about my finances on 15th August'
+Detected date pattern: '15th august' -> 2026-08-15
+

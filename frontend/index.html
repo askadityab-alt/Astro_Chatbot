@@ -1,0 +1,954 @@
+[file name]: index.html
+[file content begin]
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astro Chatbot - Dual Version</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            color: #f0f0f0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+        
+        .header {
+            background: rgba(0, 0, 0, 0.7);
+            padding: 20px;
+            text-align: center;
+            border-bottom: 2px solid #4a36e6;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+            flex-shrink: 0;
+        }
+        
+        .header h1 {
+            color: #6c63ff;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 0 0 10px rgba(108, 99, 255, 0.5);
+        }
+        
+        .header p {
+            color: #aaa;
+            font-size: 1.1rem;
+        }
+        
+        .container {
+            display: flex;
+            flex: 1;
+            padding: 20px;
+            gap: 20px;
+            max-width: 1600px;
+            margin: 0 auto;
+            width: 100%;
+            height: calc(100vh - 120px);
+            overflow: hidden;
+        }
+        
+        .sidebar {
+            width: 300px;
+            background: rgba(20, 20, 40, 0.8);
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+            border: 1px solid #333366;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            overflow: hidden;
+        }
+        
+        .sidebar-content {
+            flex: 1;
+            overflow-y: auto;
+            padding-right: 5px;
+        }
+        
+        .sidebar-content::-webkit-scrollbar {
+            width: 6px;
+        }
+        
+        .sidebar-content::-webkit-scrollbar-track {
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 10px;
+        }
+        
+        .sidebar-content::-webkit-scrollbar-thumb {
+            background: rgba(108, 99, 255, 0.5);
+            border-radius: 10px;
+        }
+        
+        .sidebar-content::-webkit-scrollbar-thumb:hover {
+            background: rgba(108, 99, 255, 0.7);
+        }
+        
+        .chat-container {
+            flex: 1;
+            background: rgba(20, 20, 40, 0.8);
+            border-radius: 15px;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+            border: 1px solid #333366;
+            overflow: hidden;
+            height: 100%;
+        }
+        
+        .chat-header {
+            padding: 20px;
+            background: rgba(30, 30, 60, 0.9);
+            border-bottom: 1px solid #4a36e6;
+            text-align: center;
+            flex-shrink: 0;
+        }
+        
+        .chat-header h2 {
+            color: #6c63ff;
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+        
+        .chat-header p {
+            color: #aaa;
+            margin-bottom: 15px;
+        }
+        
+        .version-toggle-container {
+            display: flex;
+            justify-content: center;
+            margin-top: 10px;
+        }
+        
+        .version-toggle {
+            display: flex;
+            background: rgba(40, 40, 80, 0.8);
+            border-radius: 10px;
+            padding: 5px;
+            border: 1px solid #444488;
+        }
+        
+        .version-btn {
+            padding: 8px 20px;
+            border: none;
+            border-radius: 8px;
+            background: transparent;
+            color: #aaaaff;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .version-btn.active {
+            background: linear-gradient(135deg, #4a36e6, #6c63ff);
+            color: white;
+            box-shadow: 0 3px 10px rgba(108, 99, 255, 0.3);
+        }
+        
+        .version-btn:hover:not(.active) {
+            background: rgba(108, 99, 255, 0.2);
+        }
+        
+        .version-indicator {
+            display: inline-block;
+            padding: 3px 8px;
+            border-radius: 12px;
+            font-size: 0.75rem;
+            margin-left: 10px;
+        }
+        
+        .user-version-indicator {
+            background: rgba(76, 175, 80, 0.2);
+            color: #81c784;
+            border: 1px solid #4caf50;
+        }
+        
+        .astrologer-version-indicator {
+            background: rgba(255, 152, 0, 0.2);
+            color: #ffb74d;
+            border: 1px solid #ff9800;
+        }
+        
+        .chat-messages {
+            flex: 1;
+            padding: 20px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            background: rgba(15, 15, 30, 0.5);
+        }
+        
+        .chat-messages::-webkit-scrollbar {
+            width: 8px;
+        }
+        
+        .chat-messages::-webkit-scrollbar-track {
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 10px;
+        }
+        
+        .chat-messages::-webkit-scrollbar-thumb {
+            background: rgba(108, 99, 255, 0.5);
+            border-radius: 10px;
+        }
+        
+        .chat-messages::-webkit-scrollbar-thumb:hover {
+            background: rgba(108, 99, 255, 0.7);
+        }
+        
+        .message {
+            max-width: 80%;
+            padding: 15px;
+            border-radius: 15px;
+            line-height: 1.5;
+            animation: fadeIn 0.3s ease;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .user-message {
+            background: linear-gradient(135deg, #4a36e6, #6c63ff);
+            align-self: flex-end;
+            border-bottom-right-radius: 5px;
+            color: white;
+            box-shadow: 0 4px 8px rgba(108, 99, 255, 0.3);
+        }
+        
+        .bot-message {
+            background: rgba(40, 40, 80, 0.9);
+            align-self: flex-start;
+            border-bottom-left-radius: 5px;
+            color: #f0f0f0;
+            border-left: 4px solid #6c63ff;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        
+        .astrologer-bot-message {
+            border-left: 4px solid #ff9800;
+            background: rgba(40, 30, 60, 0.9);
+        }
+        
+        .message-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            font-size: 0.85rem;
+            opacity: 0.8;
+        }
+        
+        .chat-input-container {
+            padding: 20px;
+            background: rgba(30, 30, 60, 0.9);
+            border-top: 1px solid #4a36e6;
+            display: flex;
+            gap: 10px;
+            flex-shrink: 0;
+        }
+        
+        .chat-input {
+            flex: 1;
+            padding: 15px;
+            border: none;
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            font-size: 1rem;
+            outline: none;
+            border: 1px solid #444488;
+        }
+        
+        .chat-input:focus {
+            border-color: #6c63ff;
+            box-shadow: 0 0 0 2px rgba(108, 99, 255, 0.2);
+        }
+        
+        .send-btn {
+            background: linear-gradient(135deg, #4a36e6, #6c63ff);
+            border: none;
+            border-radius: 10px;
+            color: white;
+            padding: 0 25px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .send-btn:hover {
+            background: linear-gradient(135deg, #5a46f6, #7c73ff);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(108, 99, 255, 0.4);
+        }
+        
+        .send-btn:active {
+            transform: translateY(0);
+        }
+        
+        .sidebar-section {
+            margin-bottom: 25px;
+        }
+        
+        .sidebar-title {
+            color: #6c63ff;
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #444488;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .info-box {
+            background: rgba(30, 30, 60, 0.7);
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            border-left: 3px solid #6c63ff;
+        }
+        
+        .info-box h4 {
+            color: #aaaaff;
+            margin-bottom: 5px;
+            font-size: 0.95rem;
+        }
+        
+        .info-box p {
+            font-size: 0.85rem;
+            color: #ccccff;
+        }
+        
+        .status-indicator {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px;
+            background: rgba(20, 80, 20, 0.3);
+            border-radius: 10px;
+            margin-top: auto;
+            border: 1px solid #2ecc71;
+            flex-shrink: 0;
+        }
+        
+        .status-dot {
+            width: 10px;
+            height: 10px;
+            background: #2ecc71;
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.5; }
+            100% { opacity: 1; }
+        }
+        
+        .processing-indicator {
+            display: none;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 10px;
+            color: #6c63ff;
+            font-style: italic;
+            background: rgba(15, 15, 30, 0.8);
+            position: absolute;
+            bottom: 100px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 10px;
+            z-index: 100;
+            backdrop-filter: blur(10px);
+            border: 1px solid #6c63ff;
+        }
+        
+        .loader {
+            width: 20px;
+            height: 20px;
+            border: 3px solid rgba(108, 99, 255, 0.3);
+            border-top: 3px solid #6c63ff;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .examples {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        
+        .example-btn {
+            background: rgba(108, 99, 255, 0.1);
+            border: 1px solid #444488;
+            color: #aaaaff;
+            padding: 10px 15px;
+            border-radius: 8px;
+            text-align: left;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 0.9rem;
+        }
+        
+        .example-btn:hover {
+            background: rgba(108, 99, 255, 0.2);
+            border-color: #6c63ff;
+            transform: translateX(5px);
+        }
+        
+        .timestamp {
+            font-size: 0.75rem;
+            color: #8888cc;
+        }
+        
+        .domain-tag, .time-tag, .version-tag {
+            display: inline-block;
+            padding: 3px 8px;
+            border-radius: 12px;
+            font-size: 0.75rem;
+            margin-right: 5px;
+            margin-top: 5px;
+        }
+        
+        .domain-tag {
+            background: rgba(76, 175, 80, 0.2);
+            color: #81c784;
+            border: 1px solid #4caf50;
+        }
+        
+        .time-tag {
+            background: rgba(33, 150, 243, 0.2);
+            color: #64b5f6;
+            border: 1px solid #2196f3;
+        }
+        
+        .version-tag {
+            background: rgba(156, 39, 176, 0.2);
+            color: #ba68c8;
+            border: 1px solid #9c27b0;
+        }
+        
+        .analysis-section {
+            margin-top: 15px;
+            padding: 10px;
+            background: rgba(30, 30, 60, 0.5);
+            border-radius: 8px;
+            border-left: 3px solid #6c63ff;
+        }
+        
+        .astrologer-analysis-section {
+            border-left: 3px solid #ff9800;
+            background: rgba(40, 30, 60, 0.5);
+        }
+        
+        .analysis-section h4 {
+            color: #aaaaff;
+            margin-bottom: 5px;
+            font-size: 0.9rem;
+        }
+        
+        .analysis-section ul {
+            padding-left: 20px;
+            font-size: 0.85rem;
+            color: #ccccff;
+        }
+        
+        .analysis-section li {
+            margin-bottom: 3px;
+        }
+        
+        .astrologer-rules-section {
+            margin: 10px 0;
+            padding: 10px;
+            background: rgba(255, 152, 0, 0.1);
+            border-radius: 8px;
+            border-left: 3px solid #ff9800;
+        }
+        
+        .astrologer-rules-section h5 {
+            color: #ffb74d;
+            margin-bottom: 5px;
+            font-size: 0.9rem;
+        }
+        
+        .astrologer-rule-item {
+            margin: 5px 0;
+            padding: 5px 10px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 5px;
+            font-size: 0.85rem;
+            border-left: 2px solid #ff9800;
+        }
+        
+        @media (max-width: 768px) {
+            body {
+                height: auto;
+                overflow: auto;
+            }
+            
+            .container {
+                flex-direction: column;
+                height: auto;
+                overflow: auto;
+            }
+            
+            .sidebar {
+                width: 100%;
+                height: auto;
+                max-height: 400px;
+            }
+            
+            .message {
+                max-width: 90%;
+            }
+            
+            .version-toggle {
+                flex-direction: column;
+            }
+            
+            .version-btn {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1><i class="fas fa-star-and-crescent"></i> Astrology Prediction Chatbot</h1>
+        <p>Dual Version System: Switch between User & Astrologer modes</p>
+    </div>
+    
+    <div class="container">
+        <div class="sidebar">
+            <div class="sidebar-content">
+                <div class="sidebar-section">
+                    <div class="sidebar-title">
+                        <i class="fas fa-info-circle"></i> System Status
+                    </div>
+                    <div class="info-box">
+                        <h4>Current Version</h4>
+                        <p id="current-version">User Version <span class="version-indicator user-version-indicator">AI Responses</span></p>
+                    </div>
+                    <div class="info-box">
+                        <h4>Rashi Chart Engine</h4>
+                        <p id="rashi-status">Initializing...</p>
+                    </div>
+                    <div class="info-box">
+                        <h4>Bhava Chart Engine</h4>
+                        <p id="bhava-status">Initializing...</p>
+                    </div>
+                    <div class="info-box">
+                        <h4>Groq AI Client</h4>
+                        <p id="groq-status">Checking...</p>
+                    </div>
+                </div>
+                
+                <div class="sidebar-section">
+                    <div class="sidebar-title">
+                        <i class="fas fa-bolt"></i> Quick Examples
+                    </div>
+                    <div class="examples">
+                        <button class="example-btn" onclick="setExample('Will I get a promotion in my career next month?')">
+                            <i class="fas fa-briefcase"></i> Career question
+                        </button>
+                        <button class="example-btn" onclick="setExample('What about my health issues in the coming week?')">
+                            <i class="fas fa-heartbeat"></i> Health question
+                        </button>
+                        <button class="example-btn" onclick="setExample('Should I buy property this year?')">
+                            <i class="fas fa-home"></i> Property question
+                        </button>
+                        <button class="example-btn" onclick="setExample('How will my marriage life be in 2024?')">
+                            <i class="fas fa-ring"></i> Marriage question
+                        </button>
+                        <button class="example-btn" onclick="setExample('Tell me about my finances on 15th August')">
+                            <i class="fas fa-coins"></i> Date-specific question
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="sidebar-section">
+                    <div class="sidebar-title">
+                        <i class="fas fa-history"></i> Current Session
+                    </div>
+                    <div class="info-box">
+                        <h4>Session ID</h4>
+                        <p id="session-id">Loading...</p>
+                    </div>
+                    <div class="info-box">
+                        <h4>Log Files</h4>
+                        <p>Chatbot_log.txt & Rule_log.txt</p>
+                    </div>
+                    <div class="info-box">
+                        <h4>Version Differences</h4>
+                        <p><strong>User:</strong> AI-generated responses<br><strong>Astrologer:</strong> Raw rules only</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="status-indicator">
+                <div class="status-dot"></div>
+                <div id="system-status">System Active</div>
+            </div>
+        </div>
+        
+        <div class="chat-container">
+            <div class="chat-header">
+                <h2><i class="fas fa-robot"></i> Astrology Assistant</h2>
+                <p>Ask me anything about career, health, marriage, finances, and more</p>
+                
+                <div class="version-toggle-container">
+                    <div class="version-toggle">
+                        <button id="user-version-btn" class="version-btn active" onclick="switchVersion('user')">
+                            <i class="fas fa-user"></i> User Version
+                        </button>
+                        <button id="astrologer-version-btn" class="version-btn" onclick="switchVersion('astrologer')">
+                            <i class="fas fa-crystal-ball"></i> Astrologer Version
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="chat-messages" id="chat-messages">
+                <div class="message bot-message">
+                    <div class="message-header">
+                        <span><i class="fas fa-robot"></i> AstroBot</span>
+                        <span class="timestamp">Just now</span>
+                    </div>
+                    <p>Welcome to the Astrology Prediction Chatbot with Dual Version System!</p>
+                    <p>You can switch between two modes using the toggle above:</p>
+                    
+                    <div class="analysis-section">
+                        <h4><i class="fas fa-user"></i> <strong>USER VERSION:</strong></h4>
+                        <ul>
+                            <li>AI-generated astrological interpretations</li>
+                            <li>Natural language responses via Groq AI</li>
+                            <li>Beginner-friendly explanations</li>
+                            <li>General predictions and guidance</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="analysis-section astrologer-analysis-section">
+                        <h4><i class="fas fa-crystal-ball"></i> <strong>ASTROLOGER VERSION:</strong></h4>
+                        <ul>
+                            <li>Raw astrological rules only</li>
+                            <li>No AI interpretation</li>
+                            <li>Professional-level analysis</li>
+                            <li>Shows rules from all engines</li>
+                        </ul>
+                    </div>
+                    
+                    <p>Try asking a question in your preferred mode!</p>
+                </div>
+            </div>
+            
+            <div class="processing-indicator" id="processing-indicator">
+                <div class="loader"></div>
+                <div id="processing-text">Processing your question...</div>
+            </div>
+            
+            <div class="chat-input-container">
+                <input type="text" class="chat-input" id="user-input" placeholder="Type your astrology question here... (e.g., Will I get a promotion next month?)" onkeypress="handleKeyPress(event)">
+                <button class="send-btn" onclick="sendMessage()">
+                    <i class="fas fa-paper-plane"></i> Send
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let sessionId = null;
+        let currentVersion = 'user'; // 'user' or 'astrologer'
+        let rashiEngineStatus = "Initializing...";
+        let bhavaEngineStatus = "Initializing...";
+        let groqStatus = "Checking...";
+        
+        // Initialize session when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            initializeSession();
+            checkEngineStatus();
+            updateVersionUI();
+        });
+        
+        function initializeSession() {
+            fetch('/initialize_session')
+                .then(response => response.json())
+                .then(data => {
+                    sessionId = data.session_id;
+                    document.getElementById('session-id').textContent = sessionId.substring(0, 12) + '...';
+                    addBotMessage(`Session initialized: ${data.session_id}.`, null, null, null);
+                })
+                .catch(error => {
+                    console.error('Error initializing session:', error);
+                    document.getElementById('session-id').textContent = 'Error initializing';
+                    document.getElementById('system-status').textContent = 'Session Error';
+                    document.getElementById('system-status').style.color = '#ff6b6b';
+                });
+        }
+        
+        function checkEngineStatus() {
+            fetch('/chat', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify({
+                    message: "status check",
+                    session_id: "status_check",
+                    version: "user"
+                })
+            })
+            .then(response => response.json())
+            .then(data => {
+                // Update status displays
+                document.getElementById('rashi-status').innerHTML = '<span style="color:#81c784">✓ Available</span>';
+                document.getElementById('bhava-status').innerHTML = '<span style="color:#81c784">✓ Available</span>';
+                
+                // Check Groq status
+                if (data.response && data.response.includes("Groq")) {
+                    groqStatus = "✓ Available";
+                    document.getElementById('groq-status').innerHTML = '<span style="color:#81c784">✓ Available</span>';
+                } else {
+                    groqStatus = "✗ Not Available";
+                    document.getElementById('groq-status').innerHTML = '<span style="color:#ff6b6b">✗ Not Available</span>';
+                }
+            })
+            .catch(error => {
+                document.getElementById('rashi-status').innerHTML = '<span style="color:#ff6b6b">✗ Connection Error</span>';
+                document.getElementById('bhava-status').innerHTML = '<span style="color:#ff6b6b">✗ Connection Error</span>';
+                document.getElementById('groq-status').innerHTML = '<span style="color:#ff6b6b">✗ Connection Error</span>';
+            });
+        }
+        
+        function switchVersion(version) {
+            currentVersion = version;
+            updateVersionUI();
+            
+            // Show version switch message
+            const versionName = version === 'user' ? 'User Version' : 'Astrologer Version';
+            const versionDesc = version === 'user' ? 
+                'AI-generated astrological interpretations' : 
+                'Raw astrological rules only (no AI interpretation)';
+            const versionIcon = version === 'user' ? 'fas fa-user' : 'fas fa-crystal-ball';
+            const versionColor = version === 'user' ? '#4caf50' : '#ff9800';
+            
+            addBotMessage(
+                `Switched to <strong>${versionName}</strong>: ${versionDesc}`,
+                null, 
+                null, 
+                version
+            );
+        }
+        
+        function updateVersionUI() {
+            // Update toggle buttons
+            const userBtn = document.getElementById('user-version-btn');
+            const astrologerBtn = document.getElementById('astrologer-version-btn');
+            
+            if (currentVersion === 'user') {
+                userBtn.classList.add('active');
+                astrologerBtn.classList.remove('active');
+                document.getElementById('current-version').innerHTML = 
+                    'User Version <span class="version-indicator user-version-indicator">AI Responses</span>';
+            } else {
+                userBtn.classList.remove('active');
+                astrologerBtn.classList.add('active');
+                document.getElementById('current-version').innerHTML = 
+                    'Astrologer Version <span class="version-indicator astrologer-version-indicator">Raw Rules</span>';
+            }
+            
+            // Update processing text based on version
+            const processingText = currentVersion === 'user' ? 
+                "Processing your question with AI analysis..." : 
+                "Analyzing astrological rules...";
+            document.getElementById('processing-text').textContent = processingText;
+        }
+        
+        function setExample(question) {
+            document.getElementById('user-input').value = question;
+        }
+        
+        function handleKeyPress(event) {
+            if (event.key === 'Enter') {
+                sendMessage();
+            }
+        }
+        
+        function sendMessage() {
+            const userInput = document.getElementById('user-input').value.trim();
+            if (!userInput) return;
+            
+            // Add user message to chat
+            addUserMessage(userInput);
+            
+            // Clear input
+            document.getElementById('user-input').value = '';
+            
+            // Show processing indicator
+            document.getElementById('processing-indicator').style.display = 'flex';
+            
+            // Send to backend with version
+            fetch('/chat', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify({
+                    message: userInput,
+                    session_id: sessionId,
+                    version: currentVersion
+                })
+            })
+            .then(response => response.json())
+            .then(data => {
+                // Hide processing indicator
+                document.getElementById('processing-indicator').style.display = 'none';
+                
+                // Add bot response with version info
+                addBotMessage(data.response, data.domain, data.time_window, currentVersion);
+                
+                // Log to test file for verification
+                logTestData(userInput, data);
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                document.getElementById('processing-indicator').style.display = 'none';
+                addBotMessage('Sorry, there was an error processing your request. Please try again.', null, null, currentVersion);
+            });
+        }
+        
+        function logTestData(question, data) {
+            // Simple logging function
+            console.log('Question:', question);
+            console.log('Response received for version:', currentVersion);
+            console.log('Domain:', data.domain);
+            console.log('Time Window:', data.time_window);
+        }
+        
+        function addUserMessage(text) {
+            const chatMessages = document.getElementById('chat-messages');
+            const messageDiv = document.createElement('div');
+            messageDiv.className = 'message user-message';
+            
+            const now = new Date();
+            const timestamp = now.toLocaleTimeString([], {hour: '2-digit', minute:'2-digit'});
+            
+            messageDiv.innerHTML = `
+                <div class="message-header">
+                    <span><i class="fas fa-user"></i> You</span>
+                    <span class="timestamp">${timestamp}</span>
+                </div>
+                <p>${escapeHtml(text)}</p>
+                <span class="version-tag"><i class="fas ${currentVersion === 'user' ? 'fa-user' : 'fa-crystal-ball'}"></i> ${currentVersion === 'user' ? 'User' : 'Astrologer'} Mode</span>
+            `;
+            
+            chatMessages.appendChild(messageDiv);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+        
+        function addBotMessage(text, domain = null, timeWindow = null, version = 'user') {
+            const chatMessages = document.getElementById('chat-messages');
+            const messageDiv = document.createElement('div');
+            
+            // Set appropriate class based on version
+            if (version === 'astrologer') {
+                messageDiv.className = 'message bot-message astrologer-bot-message';
+            } else {
+                messageDiv.className = 'message bot-message';
+            }
+            
+            const now = new Date();
+            const timestamp = now.toLocaleTimeString([], {hour: '2-digit', minute:'2-digit'});
+            
+            let tagsHtml = '';
+            if (domain) {
+                tagsHtml += `<span class="domain-tag"><i class="fas fa-tag"></i> Domain: ${domain}</span>`;
+            }
+            if (timeWindow) {
+                tagsHtml += `<span class="time-tag"><i class="fas fa-calendar-alt"></i> Time: ${timeWindow}</span>`;
+            }
+            tagsHtml += `<span class="version-tag"><i class="fas ${version === 'user' ? 'fa-user' : 'fa-crystal-ball'}"></i> ${version === 'user' ? 'User' : 'Astrologer'} Version</span>`;
+            
+            messageDiv.innerHTML = `
+                <div class="message-header">
+                    <span><i class="fas fa-robot"></i> AstroBot</span>
+                    <span class="timestamp">${timestamp}</span>
+                </div>
+                <p>${formatResponseText(text)}</p>
+                ${tagsHtml}
+            `;
+            
+            chatMessages.appendChild(messageDiv);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+        
+        function formatResponseText(text) {
+            // Convert **bold** to <strong> tags
+            text = text.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
+            
+            // Convert line breaks to <br> tags
+            text = text.replace(/\n/g, '<br>');
+            
+            // Convert checkmarks and x marks
+            text = text.replace(/✓/g, '<span style="color:#81c784">✓</span>');
+            text = text.replace(/✗/g, '<span style="color:#ff6b6b">✗</span>');
+            
+            // Convert section headers for astrologer version
+            if (text.includes('ASTROLOGER VERSION')) {
+                text = text.replace(/ASTROLOGER VERSION/g, '<span style="color:#ff9800; font-weight:bold">🔮 ASTROLOGER VERSION 🔮</span>');
+            }
+            
+            // Format rule sections for better readability
+            text = text.replace(/\*\*📍 BIRTH CHART \(D1\) - RULES INVOLVED:\*\*/g, '<div class="astrologer-rules-section"><h5>📍 BIRTH CHART (D1) - RULES INVOLVED:</h5>');
+            text = text.replace(/\*\*🏠 BHAVA CHALIT CHART - RULES INVOLVED:\*\*/g, '</div><div class="astrologer-rules-section"><h5>🏠 BHAVA CHALIT CHART - RULES INVOLVED:</h5>');
+            text = text.replace(/\*\*📊 (.*?) CHART - RULES INVOLVED:\*\*/g, '</div><div class="astrologer-rules-section"><h5>📊 $1 CHART - RULES INVOLVED:</h5>');
+            text = text.replace(/\*\*⏰ DASHA ANALYSIS - RULES INVOLVED:\*\*/g, '</div><div class="astrologer-rules-section"><h5>⏰ DASHA ANALYSIS - RULES INVOLVED:</h5>');
+            text = text.replace(/\*\*⚖️ SHADBALA ANALYSIS - RULES INVOLVED:\*\*/g, '</div><div class="astrologer-rules-section"><h5>⚖️ SHADBALA ANALYSIS - RULES INVOLVED:</h5>');
+            text = text.replace(/\*\*🏛️ BHAVA BALA ANALYSIS:\*\*/g, '</div><div class="astrologer-rules-section"><h5>🏛️ BHAVA BALA ANALYSIS:</h5>');
+            text = text.replace(/\*\*✨ ASHTAKVARGA ANALYSIS:\*\*/g, '</div><div class="astrologer-rules-section"><h5>✨ ASHTAKVARGA ANALYSIS:</h5>');
+            
+            // Format individual rule items
+            text = text.replace(/(\d+\.\s+.*?)(?=<br>|$)/g, '<div class="astrologer-rule-item">$1</div>');
+            
+            // Format summary sections
+            text = text.replace(/\*\*📋 ANALYSIS SUMMARY:\*\*/g, '</div><div class="analysis-section"><h4>📋 ANALYSIS SUMMARY:</h4>');
+            text = text.replace(/\*\*Note for Astrologers:\*\*/g, '</div><div class="analysis-section"><h4>Note for Astrologers:</h4>');
+            
+            return text;
+        }
+        
+        function escapeHtml(text) {
+            const div = document.createElement('div');
+            div.textContent = text;
+            return div.innerHTML;
+        }
+    </script>
+</body>
+</html>
+[file content end]

@@ -1,0 +1,837 @@
+=== RULE ENGINE LOG ===
+Session ID: 20260109_130731
+Start Time: 2026-01-09 13:07:32
+==================================================
+
+[2026-01-09 13:07:32] Session initialized
+[2026-01-09 13:07:39] Domain detection for question: 'Will I get a promotion in my career next month?'
+  - Detected D-10 (Dasamsha) via keyword: 'career'
+  - Detected D-8 (Ashtamsha) via keyword: 'will'
+Primary domain selected: D-10 - D-10 (confidence: 1.0)
+
+[2026-01-09 13:07:39] Time window detection for question: 'Will I get a promotion in my career next month?'
+Detected time pattern: 'next month' -> next_month
+Time window: 2026-02-01 to 2026-02-28
+
+[2026-01-09 13:07:39] Lazy loading Rashi engine...
+[2026-01-09 13:07:39] Rashi engine loaded: Rashi engine already initialized
+[2026-01-09 13:07:39] Rashi chart analysis completed: 9 rules matched
+[2026-01-09 13:07:39] Rashi Rule Matched:
+  Rule ID: 76
+  Rule: Sun Direct in Libra in 4th House (D1 Rashi)
+  Effect: Planetary Role:
+Sun represents authority, vitality, ego, leadership, self-expression.
+
+Sign Expression:
+In Libra, the planet expresses through air element and movable modality, shaping how its energy manifests.
+
+Life Area Affected:
+This placement influences mother, domestic happiness, residence, property, vehicles, emotional security, and inner peace.
+
+Resulting Effect:
+Because Sun operates through the qualities of Libra in this house, the native experiences these life areas in a manner consistent with the planet’s nature and the sign’s temperament. Direct motion allows results to manifest in a more external, progressive, and straightforward manner. Final outcomes depend on planetary strength, dignity, aspects, conjunctions, functional lordship, and dasha activation. This Rashi placement forms the foundation upon which all divisional charts refine results.
+  ----------------------------------------
+[2026-01-09 13:07:39] Rashi Rule Matched:
+  Rule ID: 246
+  Rule: Moon Direct in Sagittarius in 6th House (D1 Rashi)
+  Effect: Planetary Role:
+Moon represents mind, emotions, nurturing, adaptability, mental patterns.
+
+Sign Expression:
+In Sagittarius, the planet expresses through fire element and dual modality, shaping how its energy manifests.
+
+Life Area Affected:
+This placement influences diseases, debts, enemies, service, daily routines, and ability to overcome obstacles.
+
+Resulting Effect:
+Because Moon operates through the qualities of Sagittarius in this house, the native experiences these life areas in a manner consistent with the planet’s nature and the sign’s temperament. Direct motion allows results to manifest in a more external, progressive, and straightforward manner. Final outcomes depend on planetary strength, dignity, aspects, conjunctions, functional lordship, and dasha activation. This Rashi placement forms the foundation upon which all divisional charts refine results.
+  ----------------------------------------
+[2026-01-09 13:07:39] Rashi Rule Matched:
+  Rule ID: 413
+  Rule: Mars Direct in Virgo in 3th House (D1 Rashi)
+  Effect: Planetary Role:
+Mars represents energy, courage, initiative, aggression, conflict.
+
+Sign Expression:
+In Virgo, the planet expresses through earth element and dual modality, shaping how its energy manifests.
+
+Life Area Affected:
+This placement influences courage, communication, initiative, skills, younger siblings, and risk-taking ability.
+
+Resulting Effect:
+Because Mars operates through the qualities of Virgo in this house, the native experiences these life areas in a manner consistent with the planet’s nature and the sign’s temperament. Direct motion allows results to manifest in a more external, progressive, and straightforward manner. Final outcomes depend on planetary strength, dignity, aspects, conjunctions, functional lordship, and dasha activation. This Rashi placement forms the foundation upon which all divisional charts refine results.
+  ----------------------------------------
+[2026-01-09 13:07:39] Rashi Rule Matched:
+  Rule ID: 727
+  Rule: Mercury Direct in Libra in 4th House (D1 Rashi)
+  Effect: Planetary Role:
+Mercury represents intellect, communication, logic, trade, analysis.
+
+Sign Expression:
+In Libra, the planet expresses through air element and movable modality, shaping how its energy manifests.
+
+Life Area Affected:
+This placement influences mother, domestic happiness, residence, property, vehicles, emotional security, and inner peace.
+
+Resulting Effect:
+Because Mercury operates through the qualities of Libra in this house, the native experiences these life areas in a manner consistent with the planet’s nature and the sign’s temperament. Direct motion allows results to manifest in a more external, progressive, and straightforward manner. Final outcomes depend on planetary strength, dignity, aspects, conjunctions, functional lordship, and dasha activation. This Rashi placement forms the foundation upon which all divisional charts refine results.
+  ----------------------------------------
+[2026-01-09 13:07:39] Rashi Rule Matched:
+  Rule ID: 937
+  Rule: Jupiter Direct in Cancer in 1th House (D1 Rashi)
+  Effect: Planetary Role:
+Jupiter represents wisdom, growth, dharma, guidance, expansion.
+
+Sign Expression:
+In Cancer, the planet expresses through water element and movable modality, shaping how its energy manifests.
+
+Life Area Affected:
+This placement influences physical body, appearance, personality, vitality, health, and overall life direction.
+
+Resulting Effect:
+Because Jupiter operates through the qualities of Cancer in this house, the native experiences these life areas in a manner consistent with the planet’s nature and the sign’s temperament. Direct motion allows results to manifest in a more external, progressive, and straightforward manner. Final outcomes depend on planetary strength, dignity, aspects, conjunctions, functional lordship, and dasha activation. This Rashi placement forms the foundation upon which all divisional charts refine results.
+  ----------------------------------------
+[2026-01-09 13:07:39] Rashi Rule Matched:
+  Rule ID: 1304
+  Rule: Venus Retrograde in Libra in 4th House (D1 Rashi)
+  Effect: Planetary Role:
+Venus represents relationships, pleasure, harmony, art, comforts.
+
+Sign Expression:
+In Libra, the planet expresses through air element and movable modality, shaping how its energy manifests.
+
+Life Area Affected:
+This placement influences mother, domestic happiness, residence, property, vehicles, emotional security, and inner peace.
+
+Resulting Effect:
+Because Venus operates through the qualities of Libra in this house, the native experiences these life areas in a manner consistent with the planet’s nature and the sign’s temperament. Retrograde (Vakri) motion intensifies internal processing, causes delays, repetitions, or reversals, and grants additional Chesta Bala to the planet. Final outcomes depend on planetary strength, dignity, aspects, conjunctions, functional lordship, and dasha activation. This Rashi placement forms the foundation upon which all divisional charts refine results.
+  ----------------------------------------
+[2026-01-09 13:07:39] Rashi Rule Matched:
+  Rule ID: 1512
+  Rule: Saturn Retrograde in Gemini in 12th House (D1 Rashi)
+  Effect: Planetary Role:
+Saturn represents discipline, responsibility, delay, structure, karma.
+
+Sign Expression:
+In Gemini, the planet expresses through air element and dual modality, shaping how its energy manifests.
+
+Life Area Affected:
+This placement influences expenses, losses, isolation, foreign lands, subconscious patterns, and liberation (moksha).
+
+Resulting Effect:
+Because Saturn operates through the qualities of Gemini in this house, the native experiences these life areas in a manner consistent with the planet’s nature and the sign’s temperament. Retrograde (Vakri) motion intensifies internal processing, causes delays, repetitions, or reversals, and grants additional Chesta Bala to the planet. Final outcomes depend on planetary strength, dignity, aspects, conjunctions, functional lordship, and dasha activation. This Rashi placement forms the foundation upon which all divisional charts refine results.
+  ----------------------------------------
+[2026-01-09 13:07:39] Rashi Rule Matched:
+  Rule ID: 1751
+  Rule: Rahu Retrograde in Taurus in 11th House (D1 Rashi)
+  Effect: Planetary Role:
+Rahu represents material desire, obsession, ambition, unconventionality.
+
+Sign Expression:
+In Taurus, the planet expresses through earth element and fixed modality, shaping how its energy manifests.
+
+Life Area Affected:
+This placement influences gains, income, fulfillment of desires, social networks, elder siblings, and ambitions.
+
+Resulting Effect:
+Because Rahu operates through the qualities of Taurus in this house, the native experiences these life areas in a manner consistent with the planet’s nature and the sign’s temperament. Retrograde (Vakri) motion intensifies internal processing, causes delays, repetitions, or reversals, and grants additional Chesta Bala to the planet. Final outcomes depend on planetary strength, dignity, aspects, conjunctions, functional lordship, and dasha activation. This Rashi placement forms the foundation upon which all divisional charts refine results.
+  ----------------------------------------
+[2026-01-09 13:07:39] Rashi Rule Matched:
+  Rule ID: 1961
+  Rule: Ketu Retrograde in Scorpio in 5th House (D1 Rashi)
+  Effect: Planetary Role:
+Ketu represents detachment, spirituality, renunciation, past-life patterns.
+
+Sign Expression:
+In Scorpio, the planet expresses through water element and fixed modality, shaping how its energy manifests.
+
+Life Area Affected:
+This placement influences intelligence, education, creativity, romance, children, and past-life merit (Purva Punya).
+
+Resulting Effect:
+Because Ketu operates through the qualities of Scorpio in this house, the native experiences these life areas in a manner consistent with the planet’s nature and the sign’s temperament. Retrograde (Vakri) motion intensifies internal processing, causes delays, repetitions, or reversals, and grants additional Chesta Bala to the planet. Final outcomes depend on planetary strength, dignity, aspects, conjunctions, functional lordship, and dasha activation. This Rashi placement forms the foundation upon which all divisional charts refine results.
+  ----------------------------------------
+[2026-01-09 13:07:39] Lazy loading Bhava engine...
+[2026-01-09 13:07:39] Bhava engine loaded: Bhava engine already initialized
+[2026-01-09 13:07:39] Bhava chart analysis completed: 18 rules matched
+[2026-01-09 13:07:39] Bhava Rule Matched:
+  Rule ID: 73
+  Rule: Jupiter Direct in 1th Bhava (Bhava Chalit)
+  Effect: Planetary Role:
+Jupiter represents wisdom, growth, dharma, guidance, expansion.
+
+Life Area Affected:
+In the Bhava Chalit chart, this placement directly governs physical body, appearance, personality, vitality, health, and overall life direction at the level of concrete life events.
+
+Resulting Effect:
+The native experiences tangible outcomes in these areas based on the planet’s nature. Direct motion supports timely and outward expression of results. Bhava Chalit results override sign-based placement for event timing and manifestation, while still relying on Rashi strength. Final outcomes depend on aspects, conjunctions, lordship, and dashas.
+  ----------------------------------------
+[2026-01-09 13:07:39] Bhava Rule Matched:
+  Rule ID: 17
+  Rule: Moon Direct in 5th Bhava (Bhava Chalit)
+  Effect: Planetary Role:
+Moon represents mind, emotions, nurturing, adaptability, mental patterns.
+
+Life Area Affected:
+In the Bhava Chalit chart, this placement directly governs intelligence, education, creativity, romance, children, and past-life merit (Purva Punya) at the level of concrete life events.
+
+Resulting Effect:
+The native experiences tangible outcomes in these areas based on the planet’s nature. Direct motion supports timely and outward expression of results. Bhava Chalit results override sign-based placement for event timing and manifestation, while still relying on Rashi strength. Final outcomes depend on aspects, conjunctions, lordship, and dashas.
+  ----------------------------------------
+[2026-01-09 13:07:39] Bhava Rule Matched:
+  Rule ID: 4
+  Rule: Sun Direct in 4th Bhava (Bhava Chalit)
+  Effect: Planetary Role:
+Sun represents authority, vitality, ego, leadership, self-expression.
+
+Life Area Affected:
+In the Bhava Chalit chart, this placement directly governs mother, domestic happiness, residence, property, vehicles, emotional security, and inner peace at the level of concrete life events.
+
+Resulting Effect:
+The native experiences tangible outcomes in these areas based on the planet’s nature. Direct motion supports timely and outward expression of results. Bhava Chalit results override sign-based placement for event timing and manifestation, while still relying on Rashi strength. Final outcomes depend on aspects, conjunctions, lordship, and dashas.
+  ----------------------------------------
+[2026-01-09 13:07:39] Bhava Rule Matched:
+  Rule ID: 29
+  Rule: Mars Direct in 3th Bhava (Bhava Chalit)
+  Effect: Planetary Role:
+Mars represents energy, courage, initiative, aggression, conflict.
+
+Life Area Affected:
+In the Bhava Chalit chart, this placement directly governs courage, communication, initiative, skills, younger siblings, and risk-taking ability at the level of concrete life events.
+
+Resulting Effect:
+The native experiences tangible outcomes in these areas based on the planet’s nature. Direct motion supports timely and outward expression of results. Bhava Chalit results override sign-based placement for event timing and manifestation, while still relying on Rashi strength. Final outcomes depend on aspects, conjunctions, lordship, and dashas.
+  ----------------------------------------
+[2026-01-09 13:07:39] Bhava Rule Matched:
+  Rule ID: 55
+  Rule: Mercury Direct in 4th Bhava (Bhava Chalit)
+  Effect: Planetary Role:
+Mercury represents intellect, communication, logic, trade, analysis.
+
+Life Area Affected:
+In the Bhava Chalit chart, this placement directly governs mother, domestic happiness, residence, property, vehicles, emotional security, and inner peace at the level of concrete life events.
+
+Resulting Effect:
+The native experiences tangible outcomes in these areas based on the planet’s nature. Direct motion supports timely and outward expression of results. Bhava Chalit results override sign-based placement for event timing and manifestation, while still relying on Rashi strength. Final outcomes depend on aspects, conjunctions, lordship, and dashas.
+  ----------------------------------------
+[2026-01-09 13:07:39] Bhava Rule Matched:
+  Rule ID: 4
+  Rule: Sun Direct in 4th Bhava (Bhava Chalit)
+  Effect: Planetary Role:
+Sun represents authority, vitality, ego, leadership, self-expression.
+
+Life Area Affected:
+In the Bhava Chalit chart, this placement directly governs mother, domestic happiness, residence, property, vehicles, emotional security, and inner peace at the level of concrete life events.
+
+Resulting Effect:
+The native experiences tangible outcomes in these areas based on the planet’s nature. Direct motion supports timely and outward expression of results. Bhava Chalit results override sign-based placement for event timing and manifestation, while still relying on Rashi strength. Final outcomes depend on aspects, conjunctions, lordship, and dashas.
+  ----------------------------------------
+[2026-01-09 13:07:39] Bhava Rule Matched:
+  Rule ID: 55
+  Rule: Mercury Direct in 4th Bhava (Bhava Chalit)
+  Effect: Planetary Role:
+Mercury represents intellect, communication, logic, trade, analysis.
+
+Life Area Affected:
+In the Bhava Chalit chart, this placement directly governs mother, domestic happiness, residence, property, vehicles, emotional security, and inner peace at the level of concrete life events.
+
+Resulting Effect:
+The native experiences tangible outcomes in these areas based on the planet’s nature. Direct motion supports timely and outward expression of results. Bhava Chalit results override sign-based placement for event timing and manifestation, while still relying on Rashi strength. Final outcomes depend on aspects, conjunctions, lordship, and dashas.
+  ----------------------------------------
+[2026-01-09 13:07:39] Bhava Rule Matched:
+  Rule ID: 103
+  Rule: Venus Direct in 4th Bhava (Bhava Chalit)
+  Effect: Planetary Role:
+Venus represents relationships, pleasure, harmony, art, comforts.
+
+Life Area Affected:
+In the Bhava Chalit chart, this placement directly governs mother, domestic happiness, residence, property, vehicles, emotional security, and inner peace at the level of concrete life events.
+
+Resulting Effect:
+The native experiences tangible outcomes in these areas based on the planet’s nature. Direct motion supports timely and outward expression of results. Bhava Chalit results override sign-based placement for event timing and manifestation, while still relying on Rashi strength. Final outcomes depend on aspects, conjunctions, lordship, and dashas.
+  ----------------------------------------
+[2026-01-09 13:07:39] Bhava Rule Matched:
+  Rule ID: 17
+  Rule: Moon Direct in 5th Bhava (Bhava Chalit)
+  Effect: Planetary Role:
+Moon represents mind, emotions, nurturing, adaptability, mental patterns.
+
+Life Area Affected:
+In the Bhava Chalit chart, this placement directly governs intelligence, education, creativity, romance, children, and past-life merit (Purva Punya) at the level of concrete life events.
+
+Resulting Effect:
+The native experiences tangible outcomes in these areas based on the planet’s nature. Direct motion supports timely and outward expression of results. Bhava Chalit results override sign-based placement for event timing and manifestation, while still relying on Rashi strength. Final outcomes depend on aspects, conjunctions, lordship, and dashas.
+  ----------------------------------------
+[2026-01-09 13:07:39] Bhava Rule Matched:
+  Rule ID: 29
+  Rule: Mars Direct in 3th Bhava (Bhava Chalit)
+  Effect: Planetary Role:
+Mars represents energy, courage, initiative, aggression, conflict.
+
+Life Area Affected:
+In the Bhava Chalit chart, this placement directly governs courage, communication, initiative, skills, younger siblings, and risk-taking ability at the level of concrete life events.
+
+Resulting Effect:
+The native experiences tangible outcomes in these areas based on the planet’s nature. Direct motion supports timely and outward expression of results. Bhava Chalit results override sign-based placement for event timing and manifestation, while still relying on Rashi strength. Final outcomes depend on aspects, conjunctions, lordship, and dashas.
+  ----------------------------------------
+[2026-01-09 13:07:39] Bhava Rule Matched:
+  Rule ID: 73
+  Rule: Jupiter Direct in 1th Bhava (Bhava Chalit)
+  Effect: Planetary Role:
+Jupiter represents wisdom, growth, dharma, guidance, expansion.
+
+Life Area Affected:
+In the Bhava Chalit chart, this placement directly governs physical body, appearance, personality, vitality, health, and overall life direction at the level of concrete life events.
+
+Resulting Effect:
+The native experiences tangible outcomes in these areas based on the planet’s nature. Direct motion supports timely and outward expression of results. Bhava Chalit results override sign-based placement for event timing and manifestation, while still relying on Rashi strength. Final outcomes depend on aspects, conjunctions, lordship, and dashas.
+  ----------------------------------------
+[2026-01-09 13:07:39] Bhava Rule Matched:
+  Rule ID: 141
+  Rule: Saturn Direct in 11th Bhava (Bhava Chalit)
+  Effect: Planetary Role:
+Saturn represents discipline, responsibility, delay, structure, karma.
+
+Life Area Affected:
+In the Bhava Chalit chart, this placement directly governs gains, income, fulfillment of desires, social networks, elder siblings, and ambitions at the level of concrete life events.
+
+Resulting Effect:
+The native experiences tangible outcomes in these areas based on the planet’s nature. Direct motion supports timely and outward expression of results. Bhava Chalit results override sign-based placement for event timing and manifestation, while still relying on Rashi strength. Final outcomes depend on aspects, conjunctions, lordship, and dashas.
+  ----------------------------------------
+[2026-01-09 13:07:39] Bhava Rule Matched:
+  Rule ID: 141
+  Rule: Saturn Direct in 11th Bhava (Bhava Chalit)
+  Effect: Planetary Role:
+Saturn represents discipline, responsibility, delay, structure, karma.
+
+Life Area Affected:
+In the Bhava Chalit chart, this placement directly governs gains, income, fulfillment of desires, social networks, elder siblings, and ambitions at the level of concrete life events.
+
+Resulting Effect:
+The native experiences tangible outcomes in these areas based on the planet’s nature. Direct motion supports timely and outward expression of results. Bhava Chalit results override sign-based placement for event timing and manifestation, while still relying on Rashi strength. Final outcomes depend on aspects, conjunctions, lordship, and dashas.
+  ----------------------------------------
+[2026-01-09 13:07:39] Bhava Rule Matched:
+  Rule ID: 73
+  Rule: Jupiter Direct in 1th Bhava (Bhava Chalit)
+  Effect: Planetary Role:
+Jupiter represents wisdom, growth, dharma, guidance, expansion.
+
+Life Area Affected:
+In the Bhava Chalit chart, this placement directly governs physical body, appearance, personality, vitality, health, and overall life direction at the level of concrete life events.
+
+Resulting Effect:
+The native experiences tangible outcomes in these areas based on the planet’s nature. Direct motion supports timely and outward expression of results. Bhava Chalit results override sign-based placement for event timing and manifestation, while still relying on Rashi strength. Final outcomes depend on aspects, conjunctions, lordship, and dashas.
+  ----------------------------------------
+[2026-01-09 13:07:39] Bhava Rule Matched:
+  Rule ID: 29
+  Rule: Mars Direct in 3th Bhava (Bhava Chalit)
+  Effect: Planetary Role:
+Mars represents energy, courage, initiative, aggression, conflict.
+
+Life Area Affected:
+In the Bhava Chalit chart, this placement directly governs courage, communication, initiative, skills, younger siblings, and risk-taking ability at the level of concrete life events.
+
+Resulting Effect:
+The native experiences tangible outcomes in these areas based on the planet’s nature. Direct motion supports timely and outward expression of results. Bhava Chalit results override sign-based placement for event timing and manifestation, while still relying on Rashi strength. Final outcomes depend on aspects, conjunctions, lordship, and dashas.
+  ----------------------------------------
+[2026-01-09 13:07:39] Bhava Rule Matched:
+  Rule ID: 141
+  Rule: Saturn Direct in 11th Bhava (Bhava Chalit)
+  Effect: Planetary Role:
+Saturn represents discipline, responsibility, delay, structure, karma.
+
+Life Area Affected:
+In the Bhava Chalit chart, this placement directly governs gains, income, fulfillment of desires, social networks, elder siblings, and ambitions at the level of concrete life events.
+
+Resulting Effect:
+The native experiences tangible outcomes in these areas based on the planet’s nature. Direct motion supports timely and outward expression of results. Bhava Chalit results override sign-based placement for event timing and manifestation, while still relying on Rashi strength. Final outcomes depend on aspects, conjunctions, lordship, and dashas.
+  ----------------------------------------
+[2026-01-09 13:07:39] Bhava Rule Matched:
+  Rule ID: 103
+  Rule: Venus Direct in 4th Bhava (Bhava Chalit)
+  Effect: Planetary Role:
+Venus represents relationships, pleasure, harmony, art, comforts.
+
+Life Area Affected:
+In the Bhava Chalit chart, this placement directly governs mother, domestic happiness, residence, property, vehicles, emotional security, and inner peace at the level of concrete life events.
+
+Resulting Effect:
+The native experiences tangible outcomes in these areas based on the planet’s nature. Direct motion supports timely and outward expression of results. Bhava Chalit results override sign-based placement for event timing and manifestation, while still relying on Rashi strength. Final outcomes depend on aspects, conjunctions, lordship, and dashas.
+  ----------------------------------------
+[2026-01-09 13:07:39] Bhava Rule Matched:
+  Rule ID: 55
+  Rule: Mercury Direct in 4th Bhava (Bhava Chalit)
+  Effect: Planetary Role:
+Mercury represents intellect, communication, logic, trade, analysis.
+
+Life Area Affected:
+In the Bhava Chalit chart, this placement directly governs mother, domestic happiness, residence, property, vehicles, emotional security, and inner peace at the level of concrete life events.
+
+Resulting Effect:
+The native experiences tangible outcomes in these areas based on the planet’s nature. Direct motion supports timely and outward expression of results. Bhava Chalit results override sign-based placement for event timing and manifestation, while still relying on Rashi strength. Final outcomes depend on aspects, conjunctions, lordship, and dashas.
+  ----------------------------------------
+[2026-01-09 13:07:39] Lazy loading Bhava Bala engine...
+[2026-01-09 13:07:39] Bhava Bala engine loaded: Bhava Bala engine already initialized
+[2026-01-09 13:07:39] BHAVA BALA ANALYSIS:
+Bhava Bala (Bhava : Lord : Lord Strength):
+ 1 : Moon         : Weak
+ 2 : Sun          : Weak
+ 3 : Mercury      : Weak
+ 4 : Venus        : Weak
+ 5 : Mars         : Weak
+ 6 : Jupiter      : Weak
+ 7 : Saturn       : Weak
+ 8 : Saturn       : Weak
+ 9 : Jupiter      : Weak
+10 : Mars         : Weak
+11 : Venus        : Weak
+12 : Mercury      : Weak
+
+Bhava Strength Summary:
+  Strong Bhavas: [] (0 total)
+  Moderate Bhavas: [1, 4, 5, 6, 9, 12] (6 total)
+  Weak Bhavas: [2, 3, 7, 8, 10, 11] (6 total)
+--------------------------------------------------
+[2026-01-09 13:07:39] Bhava Bala analysis completed: 12 bhavas loaded
+[2026-01-09 13:07:39] Lazy loading Varga engine...
+[2026-01-09 13:07:39] Varga engine loaded: Varga engine already initialized
+[2026-01-09 13:07:39] VARGA CHART ANALYSIS:
+  Chart: D-10 (Dasamsa Chart (D10))
+  Planets: 9
+  Rules Available: 2016
+  Matched Rules: 9
+
+  MATCHED VARGA RULES:
+    Rule ID: 20
+    Rule: Sun Direct in Taurus in 8th House (D10_Dasamsha)
+    Effect Preview: Planetary Role:
+Sun represents authority, vitality, ego, leadership.
+
+Sign Expression:
+In Taurus, th...
+    ------------------------------
+    Rule ID: 243
+    Rule: Moon Direct in Sagittarius in 3th House (D10_Dasamsha)
+    Effect Preview: Planetary Role:
+Moon represents mind, emotions, adaptability, nurturing.
+
+Sign Expression:
+In Sagitt...
+    ------------------------------
+    Rule ID: 459
+    Rule: Mars Direct in Scorpio in 2th House (D10_Dasamsha)
+    Effect Preview: Planetary Role:
+Mars represents energy, courage, aggression, initiative.
+
+Sign Expression:
+In Scorpi...
+    ------------------------------
+    Rule ID: 851
+    Rule: Mercury Direct in Pisces in 6th House (D10_Dasamsha)
+    Effect Preview: Planetary Role:
+Mercury represents intellect, communication, logic, trade.
+
+Sign Expression:
+In Pisc...
+    ------------------------------
+    Rule ID: 1009
+    Rule: Jupiter Direct in Libra in 1th House (D10_Dasamsha)
+    Effect Preview: Planetary Role:
+Jupiter represents wisdom, growth, dharma, guidance.
+
+Sign Expression:
+In Libra, the...
+    ------------------------------
+    Rule ID: 1376
+    Rule: Venus Retrograde in Capricorn in 4th House (D10_Dasamsha)
+    Effect Preview: Planetary Role:
+Venus represents relationships, pleasure, harmony, art.
+
+Sign Expression:
+In Caprico...
+    ------------------------------
+    Rule ID: 1532
+    Rule: Saturn Retrograde in Cancer in 10th House (D10_Dasamsha)
+    Effect Preview: Planetary Role:
+Saturn represents discipline, delay, responsibility, karma.
+
+Sign Expression:
+In Can...
+    ------------------------------
+    Rule ID: 1761
+    Rule: Rahu Retrograde in Gemini in 9th House (D10_Dasamsha)
+    Effect Preview: Planetary Role:
+Rahu represents desire, obsession, ambition, unconventionality.
+
+Sign Expression:
+In...
+    ------------------------------
+    Rule ID: 1971
+    Rule: Ketu Retrograde in Sagittarius in 3th House (D10_Dasamsha)
+    Effect Preview: Planetary Role:
+Ketu represents detachment, spirituality, renunciation.
+
+Sign Expression:
+In Sagitta...
+    ------------------------------
+
+  PLANET PLACEMENTS:
+    Sun Direct in Taurus in 8th House
+    Moon Direct in Sagittarius in 3rd House
+    Mars Direct in Scorpio in 2nd House
+    Mercury Direct in Pisces in 6th House
+    Jupiter Direct in Libra in 1st House
+    Venus Retrograde in Capricorn in 4th House
+    Saturn Retrograde in Cancer in 10th House
+    Rahu Retrograde in Gemini in 9th House
+    Ketu Retrograde in Sagittarius in 3rd House
+--------------------------------------------------
+[2026-01-09 13:07:39] Varga chart analysis completed: 9 rules matched for D-10
+[2026-01-09 13:07:39] Varga Rule Matched:
+  Rule ID: 20
+  Rule: Sun Direct in Taurus in 8th House (D10_Dasamsha)
+  Effect: Planetary Role:
+Sun represents authority, vitality, ego, leadership.
+
+Sign Expression:
+In Taurus, the planet expresses through earth element and fixed modality.
+
+Life Vertical of D10_Dasamsha:
+This divisional chart specifically refines matters related to career, profession, status, and achievements.
+
+House Activation:
+In the 8th house, this placement affects longevity and transformation within the context of career, profession, status, and achievements.
+
+Resulting Effect:
+The planet influences this area according to its nature and sign-based expression. Direct motion allows clearer and more externalized manifestation. This varga result manifests only to the extent promised by the Rashi (D1) and Bhava Chalit charts.
+  ----------------------------------------
+[2026-01-09 13:07:39] Varga Rule Matched:
+  Rule ID: 243
+  Rule: Moon Direct in Sagittarius in 3th House (D10_Dasamsha)
+  Effect: Planetary Role:
+Moon represents mind, emotions, adaptability, nurturing.
+
+Sign Expression:
+In Sagittarius, the planet expresses through fire element and dual modality.
+
+Life Vertical of D10_Dasamsha:
+This divisional chart specifically refines matters related to career, profession, status, and achievements.
+
+House Activation:
+In the 3th house, this placement affects courage and effort within the context of career, profession, status, and achievements.
+
+Resulting Effect:
+The planet influences this area according to its nature and sign-based expression. Direct motion allows clearer and more externalized manifestation. This varga result manifests only to the extent promised by the Rashi (D1) and Bhava Chalit charts.
+  ----------------------------------------
+[2026-01-09 13:07:39] Varga Rule Matched:
+  Rule ID: 459
+  Rule: Mars Direct in Scorpio in 2th House (D10_Dasamsha)
+  Effect: Planetary Role:
+Mars represents energy, courage, aggression, initiative.
+
+Sign Expression:
+In Scorpio, the planet expresses through water element and fixed modality.
+
+Life Vertical of D10_Dasamsha:
+This divisional chart specifically refines matters related to career, profession, status, and achievements.
+
+House Activation:
+In the 2th house, this placement affects wealth and resources within the context of career, profession, status, and achievements.
+
+Resulting Effect:
+The planet influences this area according to its nature and sign-based expression. Direct motion allows clearer and more externalized manifestation. This varga result manifests only to the extent promised by the Rashi (D1) and Bhava Chalit charts.
+  ----------------------------------------
+[2026-01-09 13:07:39] Varga Rule Matched:
+  Rule ID: 851
+  Rule: Mercury Direct in Pisces in 6th House (D10_Dasamsha)
+  Effect: Planetary Role:
+Mercury represents intellect, communication, logic, trade.
+
+Sign Expression:
+In Pisces, the planet expresses through water element and dual modality.
+
+Life Vertical of D10_Dasamsha:
+This divisional chart specifically refines matters related to career, profession, status, and achievements.
+
+House Activation:
+In the 6th house, this placement affects health and challenges within the context of career, profession, status, and achievements.
+
+Resulting Effect:
+The planet influences this area according to its nature and sign-based expression. Direct motion allows clearer and more externalized manifestation. This varga result manifests only to the extent promised by the Rashi (D1) and Bhava Chalit charts.
+  ----------------------------------------
+[2026-01-09 13:07:39] Varga Rule Matched:
+  Rule ID: 1009
+  Rule: Jupiter Direct in Libra in 1th House (D10_Dasamsha)
+  Effect: Planetary Role:
+Jupiter represents wisdom, growth, dharma, guidance.
+
+Sign Expression:
+In Libra, the planet expresses through air element and movable modality.
+
+Life Vertical of D10_Dasamsha:
+This divisional chart specifically refines matters related to career, profession, status, and achievements.
+
+House Activation:
+In the 1th house, this placement affects self and identity within the context of career, profession, status, and achievements.
+
+Resulting Effect:
+The planet influences this area according to its nature and sign-based expression. Direct motion allows clearer and more externalized manifestation. This varga result manifests only to the extent promised by the Rashi (D1) and Bhava Chalit charts.
+  ----------------------------------------
+[2026-01-09 13:07:39] Varga Rule Matched:
+  Rule ID: 1376
+  Rule: Venus Retrograde in Capricorn in 4th House (D10_Dasamsha)
+  Effect: Planetary Role:
+Venus represents relationships, pleasure, harmony, art.
+
+Sign Expression:
+In Capricorn, the planet expresses through earth element and movable modality.
+
+Life Vertical of D10_Dasamsha:
+This divisional chart specifically refines matters related to career, profession, status, and achievements.
+
+House Activation:
+In the 4th house, this placement affects home and stability within the context of career, profession, status, and achievements.
+
+Resulting Effect:
+The planet influences this area according to its nature and sign-based expression. Retrograde motion internalizes results, causes delay or repetition, and intensifies karmic themes. This varga result manifests only to the extent promised by the Rashi (D1) and Bhava Chalit charts.
+  ----------------------------------------
+[2026-01-09 13:07:39] Varga Rule Matched:
+  Rule ID: 1532
+  Rule: Saturn Retrograde in Cancer in 10th House (D10_Dasamsha)
+  Effect: Planetary Role:
+Saturn represents discipline, delay, responsibility, karma.
+
+Sign Expression:
+In Cancer, the planet expresses through water element and movable modality.
+
+Life Vertical of D10_Dasamsha:
+This divisional chart specifically refines matters related to career, profession, status, and achievements.
+
+House Activation:
+In the 10th house, this placement affects career and authority within the context of career, profession, status, and achievements.
+
+Resulting Effect:
+The planet influences this area according to its nature and sign-based expression. Retrograde motion internalizes results, causes delay or repetition, and intensifies karmic themes. This varga result manifests only to the extent promised by the Rashi (D1) and Bhava Chalit charts.
+  ----------------------------------------
+[2026-01-09 13:07:39] Varga Rule Matched:
+  Rule ID: 1761
+  Rule: Rahu Retrograde in Gemini in 9th House (D10_Dasamsha)
+  Effect: Planetary Role:
+Rahu represents desire, obsession, ambition, unconventionality.
+
+Sign Expression:
+In Gemini, the planet expresses through air element and dual modality.
+
+Life Vertical of D10_Dasamsha:
+This divisional chart specifically refines matters related to career, profession, status, and achievements.
+
+House Activation:
+In the 9th house, this placement affects fortune and dharma within the context of career, profession, status, and achievements.
+
+Resulting Effect:
+The planet influences this area according to its nature and sign-based expression. Retrograde motion internalizes results, causes delay or repetition, and intensifies karmic themes. This varga result manifests only to the extent promised by the Rashi (D1) and Bhava Chalit charts.
+  ----------------------------------------
+[2026-01-09 13:07:39] Varga Rule Matched:
+  Rule ID: 1971
+  Rule: Ketu Retrograde in Sagittarius in 3th House (D10_Dasamsha)
+  Effect: Planetary Role:
+Ketu represents detachment, spirituality, renunciation.
+
+Sign Expression:
+In Sagittarius, the planet expresses through fire element and dual modality.
+
+Life Vertical of D10_Dasamsha:
+This divisional chart specifically refines matters related to career, profession, status, and achievements.
+
+House Activation:
+In the 3th house, this placement affects courage and effort within the context of career, profession, status, and achievements.
+
+Resulting Effect:
+The planet influences this area according to its nature and sign-based expression. Retrograde motion internalizes results, causes delay or repetition, and intensifies karmic themes. This varga result manifests only to the extent promised by the Rashi (D1) and Bhava Chalit charts.
+  ----------------------------------------
+[2026-01-09 13:07:39] Lazy loading Dasha engine...
+[2026-01-09 13:07:39] Dasha engine loaded: Dasha engine already initialized
+[2026-01-09 13:07:40] DASHA ANALYSIS:
+  Nakshatra: Mula
+  Target Date: 2026-02-01
+  Dasha Sequence:
+    - Mahadasha: Venus
+    - Bhukti: Mercury
+    - Pratyantar: Venus
+    - Sookshma: Saturn
+    - Prana: Ketu
+  Rule Strings by Level:
+    - Mahadasha: Mula Nakshatra × Venus Mahadasha
+    - Bhukti: Mula Nakshatra × Mercury Bhukti
+    - Pratyantar: Mula Nakshatra × Venus Pratyantar
+    - Sookshma: Mula Nakshatra × Saturn Sookshma
+    - Prana: Mula Nakshatra × Ketu Prana
+  Total Rules Matched: 4
+
+  MATCHED DASHA RULES BY LEVEL:
+    Mahadasha:
+      Rule ID: 816
+      Rule: Mula Nakshatra × Venus Mahadasha
+      Effect: Nakshatra Foundation:
+Mula sets the subconscious life theme of root destruction, liberation.
+
+Dasha Level Context:
+The Mahadasha represents the major life agenda and dominant karmic theme.
+
+Dasha Lord Activation:
+Venus activates themes of relationships, pleasure, values at this level.
+
+Resulting Effect:
+When Venus operates at the Mahadasha level under the influence of Mula, life events, mental focus, or external circumstances express through root destruction, liberation combined with relationships, pleasure, values. Lower dasha levels refine timing and intensity, while higher levels set the scope of results.
+
+Interpretation Rule:
+Final outcomes depend on Rashi (D1) promise, Bhava Chalit manifestation, planetary strength (Shadbala), and house support (Ashtakavarga & Bhava Bala).
+      ------------------------------
+    Pratyantar:
+      Rule ID: 834
+      Rule: Mula Nakshatra × Venus Pratyantar
+      Effect: Nakshatra Foundation:
+Mula sets the subconscious life theme of root destruction, liberation.
+
+Dasha Level Context:
+The Pratyantar represents the event-level activation within the sub-period.
+
+Dasha Lord Activation:
+Venus activates themes of relationships, pleasure, values at this level.
+
+Resulting Effect:
+When Venus operates at the Pratyantar level under the influence of Mula, life events, mental focus, or external circumstances express through root destruction, liberation combined with relationships, pleasure, values. Lower dasha levels refine timing and intensity, while higher levels set the scope of results.
+
+Interpretation Rule:
+Final outcomes depend on Rashi (D1) promise, Bhava Chalit manifestation, planetary strength (Shadbala), and house support (Ashtakavarga & Bhava Bala).
+      ------------------------------
+    Sookshma:
+      Rule ID: 844
+      Rule: Mula Nakshatra × Saturn Sookshma
+      Effect: Nakshatra Foundation:
+Mula sets the subconscious life theme of root destruction, liberation.
+
+Dasha Level Context:
+The Sookshma represents the subtle psychological and situational trigger.
+
+Dasha Lord Activation:
+Saturn activates themes of discipline, delay, karma at this level.
+
+Resulting Effect:
+When Saturn operates at the Sookshma level under the influence of Mula, life events, mental focus, or external circumstances express through root destruction, liberation combined with discipline, delay, karma. Lower dasha levels refine timing and intensity, while higher levels set the scope of results.
+
+Interpretation Rule:
+Final outcomes depend on Rashi (D1) promise, Bhava Chalit manifestation, planetary strength (Shadbala), and house support (Ashtakavarga & Bhava Bala).
+      ------------------------------
+    Prana:
+      Rule ID: 855
+      Rule: Mula Nakshatra × Ketu Prana
+      Effect: Nakshatra Foundation:
+Mula sets the subconscious life theme of root destruction, liberation.
+
+Dasha Level Context:
+The Prana represents the immediate timing spark and final activation.
+
+Dasha Lord Activation:
+Ketu activates themes of detachment, liberation, insight at this level.
+
+Resulting Effect:
+When Ketu operates at the Prana level under the influence of Mula, life events, mental focus, or external circumstances express through root destruction, liberation combined with detachment, liberation, insight. Lower dasha levels refine timing and intensity, while higher levels set the scope of results.
+
+Interpretation Rule:
+Final outcomes depend on Rashi (D1) promise, Bhava Chalit manifestation, planetary strength (Shadbala), and house support (Ashtakavarga & Bhava Bala).
+      ------------------------------
+
+  PRIMARY DASHA RULE (Mahadasha):
+    Rule ID: 816
+    Rule: Mula Nakshatra × Venus Mahadasha
+    Effect: Nakshatra Foundation:
+Mula sets the subconscious life theme of root destruction, liberation.
+
+Dasha Level Context:
+The Mahadasha represents the major life agenda and dominant karmic theme.
+
+Dasha Lord Activation:
+Venus activates themes of relationships, pleasure, values at this level.
+
+Resulting Effect:
+When Venus operates at the Mahadasha level under the influence of Mula, life events, mental focus, or external circumstances express through root destruction, liberation combined with relationships, pleasure, values. Lower dasha levels refine timing and intensity, while higher levels set the scope of results.
+
+Interpretation Rule:
+Final outcomes depend on Rashi (D1) promise, Bhava Chalit manifestation, planetary strength (Shadbala), and house support (Ashtakavarga & Bhava Bala).
+--------------------------------------------------
+[2026-01-09 13:07:40] Dasha analysis completed: 4 rules matched
+[2026-01-09 13:07:40] Dasha-Mahadasha Rule Matched:
+  Rule ID: 816
+  Rule: Mula Nakshatra × Venus Mahadasha
+  Effect: Nakshatra Foundation:
+Mula sets the subconscious life theme of root destruction, liberation.
+
+Dasha Level Context:
+The Mahadasha represents the major life agenda and dominant karmic theme.
+
+Dasha Lord Activation:
+Venus activates themes of relationships, pleasure, values at this level.
+
+Resulting Effect:
+When Venus operates at the Mahadasha level under the influence of Mula, life events, mental focus, or external circumstances express through root destruction, liberation combined with relationships, pleasure, values. Lower dasha levels refine timing and intensity, while higher levels set the scope of results.
+
+Interpretation Rule:
+Final outcomes depend on Rashi (D1) promise, Bhava Chalit manifestation, planetary strength (Shadbala), and house support (Ashtakavarga & Bhava Bala).
+  ----------------------------------------
+[2026-01-09 13:07:40] Dasha-Pratyantar Rule Matched:
+  Rule ID: 834
+  Rule: Mula Nakshatra × Venus Pratyantar
+  Effect: Nakshatra Foundation:
+Mula sets the subconscious life theme of root destruction, liberation.
+
+Dasha Level Context:
+The Pratyantar represents the event-level activation within the sub-period.
+
+Dasha Lord Activation:
+Venus activates themes of relationships, pleasure, values at this level.
+
+Resulting Effect:
+When Venus operates at the Pratyantar level under the influence of Mula, life events, mental focus, or external circumstances express through root destruction, liberation combined with relationships, pleasure, values. Lower dasha levels refine timing and intensity, while higher levels set the scope of results.
+
+Interpretation Rule:
+Final outcomes depend on Rashi (D1) promise, Bhava Chalit manifestation, planetary strength (Shadbala), and house support (Ashtakavarga & Bhava Bala).
+  ----------------------------------------
+[2026-01-09 13:07:40] Dasha-Sookshma Rule Matched:
+  Rule ID: 844
+  Rule: Mula Nakshatra × Saturn Sookshma
+  Effect: Nakshatra Foundation:
+Mula sets the subconscious life theme of root destruction, liberation.
+
+Dasha Level Context:
+The Sookshma represents the subtle psychological and situational trigger.
+
+Dasha Lord Activation:
+Saturn activates themes of discipline, delay, karma at this level.
+
+Resulting Effect:
+When Saturn operates at the Sookshma level under the influence of Mula, life events, mental focus, or external circumstances express through root destruction, liberation combined with discipline, delay, karma. Lower dasha levels refine timing and intensity, while higher levels set the scope of results.
+
+Interpretation Rule:
+Final outcomes depend on Rashi (D1) promise, Bhava Chalit manifestation, planetary strength (Shadbala), and house support (Ashtakavarga & Bhava Bala).
+  ----------------------------------------
+[2026-01-09 13:07:40] Dasha-Prana Rule Matched:
+  Rule ID: 855
+  Rule: Mula Nakshatra × Ketu Prana
+  Effect: Nakshatra Foundation:
+Mula sets the subconscious life theme of root destruction, liberation.
+
+Dasha Level Context:
+The Prana represents the immediate timing spark and final activation.
+
+Dasha Lord Activation:
+Ketu activates themes of detachment, liberation, insight at this level.
+
+Resulting Effect:
+When Ketu operates at the Prana level under the influence of Mula, life events, mental focus, or external circumstances express through root destruction, liberation combined with detachment, liberation, insight. Lower dasha levels refine timing and intensity, while higher levels set the scope of results.
+
+Interpretation Rule:
+Final outcomes depend on Rashi (D1) promise, Bhava Chalit manifestation, planetary strength (Shadbala), and house support (Ashtakavarga & Bhava Bala).
+  ----------------------------------------
+[2026-01-09 13:07:40] Lazy loading Shadbala engine...
+[2026-01-09 13:07:40] Shadbala engine failed to load: Shadbala engine failed: No shadbala data found in Chart.json

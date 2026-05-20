@@ -1,0 +1,8 @@
+=== ASTRO CHATBOT SESSION LOG ===
+Session ID: 20260109_151601
+Start Time: 2026-01-09 15:16:01
+==================================================
+
+[2026-01-09 15:16:01] System: Session started
+[2026-01-09 15:16:22] User: Will I get a promotion in my career next month?
+[2026-01-09 15:16:22] Bot: Groq client not available: Failed to initialize Groq client: module 'groq' has no attribute 'Groq'

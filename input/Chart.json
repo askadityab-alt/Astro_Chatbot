@@ -1,0 +1,3423 @@
+{
+  "astrological_data": {
+    "ashtakavarga": {
+      "bhinna": {
+        "Jupiter": {
+          "Aquarius": 3,
+          "Aries": 5,
+          "Cancer": 6,
+          "Capricorn": 5,
+          "Gemini": 5,
+          "Leo": 7,
+          "Libra": 7,
+          "Pisces": 4,
+          "Sagittarius": 3,
+          "Scorpio": 5,
+          "Taurus": 4,
+          "Virgo": 2
+        },
+        "Mars": {
+          "Aquarius": 4,
+          "Aries": 4,
+          "Cancer": 3,
+          "Capricorn": 1,
+          "Gemini": 3,
+          "Leo": 3,
+          "Libra": 2,
+          "Pisces": 5,
+          "Sagittarius": 6,
+          "Scorpio": 0,
+          "Taurus": 4,
+          "Virgo": 4
+        },
+        "Mercury": {
+          "Aquarius": 6,
+          "Aries": 3,
+          "Cancer": 5,
+          "Capricorn": 3,
+          "Gemini": 6,
+          "Leo": 4,
+          "Libra": 5,
+          "Pisces": 5,
+          "Sagittarius": 6,
+          "Scorpio": 1,
+          "Taurus": 5,
+          "Virgo": 5
+        },
+        "Moon": {
+          "Aquarius": 5,
+          "Aries": 6,
+          "Cancer": 5,
+          "Capricorn": 4,
+          "Gemini": 4,
+          "Leo": 4,
+          "Libra": 5,
+          "Pisces": 1,
+          "Sagittarius": 5,
+          "Scorpio": 2,
+          "Taurus": 6,
+          "Virgo": 2
+        },
+        "Saturn": {
+          "Aquarius": 2,
+          "Aries": 3,
+          "Cancer": 4,
+          "Capricorn": 2,
+          "Gemini": 3,
+          "Leo": 5,
+          "Libra": 4,
+          "Pisces": 2,
+          "Sagittarius": 2,
+          "Scorpio": 4,
+          "Taurus": 5,
+          "Virgo": 3
+        },
+        "Sun": {
+          "Aquarius": 3,
+          "Aries": 5,
+          "Cancer": 4,
+          "Capricorn": 2,
+          "Gemini": 5,
+          "Leo": 2,
+          "Libra": 4,
+          "Pisces": 5,
+          "Sagittarius": 5,
+          "Scorpio": 2,
+          "Taurus": 5,
+          "Virgo": 6
+        },
+        "Venus": {
+          "Aquarius": 7,
+          "Aries": 3,
+          "Cancer": 4,
+          "Capricorn": 4,
+          "Gemini": 2,
+          "Leo": 7,
+          "Libra": 4,
+          "Pisces": 5,
+          "Sagittarius": 3,
+          "Scorpio": 5,
+          "Taurus": 5,
+          "Virgo": 3
+        }
+      },
+      "sarva": {
+        "Aquarius": 30,
+        "Aries": 29,
+        "Cancer": 31,
+        "Capricorn": 21,
+        "Gemini": 28,
+        "Leo": 32,
+        "Libra": 31,
+        "Pisces": 27,
+        "Sagittarius": 30,
+        "Scorpio": 19,
+        "Taurus": 34,
+        "Virgo": 25
+      },
+      "summary": {
+        "average_score": 28.08,
+        "max_score": 34,
+        "max_sign": "Taurus",
+        "min_score": 19,
+        "min_sign": "Scorpio",
+        "planetary_strengths": {
+          "Jupiter": {
+            "graha_guna": 134,
+            "rasi_guna": 166,
+            "shuddha_bindu": 300,
+            "strength": "Excellent"
+          },
+          "Mars": {
+            "graha_guna": 88,
+            "rasi_guna": 169,
+            "shuddha_bindu": 257,
+            "strength": "Excellent"
+          },
+          "Mercury": {
+            "graha_guna": 161,
+            "rasi_guna": 200,
+            "shuddha_bindu": 361,
+            "strength": "Excellent"
+          },
+          "Moon": {
+            "graha_guna": 141,
+            "rasi_guna": 186,
+            "shuddha_bindu": 327,
+            "strength": "Excellent"
+          },
+          "Saturn": {
+            "graha_guna": 77,
+            "rasi_guna": 108,
+            "shuddha_bindu": 185,
+            "strength": "Moderate"
+          },
+          "Sun": {
+            "graha_guna": 69,
+            "rasi_guna": 149,
+            "shuddha_bindu": 218,
+            "strength": "Good"
+          },
+          "Venus": {
+            "graha_guna": 117,
+            "rasi_guna": 124,
+            "shuddha_bindu": 241,
+            "strength": "Good"
+          }
+        },
+        "total_bindus": 337
+      }
+    },
+    "bhava_bala": {
+      "results": {
+        "bhava_bala_evaluations": {
+          "1": {
+            "aspecting_planets": [],
+            "benefic_count": 2,
+            "benefic_planets": [
+              "Moon (Lord)",
+              "Jupiter"
+            ],
+            "bhava_bala_class": "Moderate",
+            "bhava_cusp": 112.32,
+            "bhava_number": 1,
+            "dominant_influence": "Benefic",
+            "has_sandhi": false,
+            "lord": "Moon",
+            "lord_strength": "Weak",
+            "malefic_count": 0,
+            "malefic_planets": [],
+            "occupant_planets": [
+              "Jupiter"
+            ],
+            "sandhi_planets": [],
+            "total_influences": 2
+          },
+          "2": {
+            "aspecting_planets": [],
+            "benefic_count": 0,
+            "benefic_planets": [],
+            "bhava_bala_class": "Weak",
+            "bhava_cusp": 142.32,
+            "bhava_number": 2,
+            "dominant_influence": "Malefic",
+            "has_sandhi": false,
+            "lord": "Sun",
+            "lord_strength": "Weak",
+            "malefic_count": 1,
+            "malefic_planets": [
+              "Sun (Lord)"
+            ],
+            "occupant_planets": [],
+            "sandhi_planets": [],
+            "total_influences": 1
+          },
+          "3": {
+            "aspecting_planets": [],
+            "benefic_count": 1,
+            "benefic_planets": [
+              "Mercury (Lord)"
+            ],
+            "bhava_bala_class": "Weak",
+            "bhava_cusp": 172.32,
+            "bhava_number": 3,
+            "dominant_influence": "Malefic",
+            "has_sandhi": false,
+            "lord": "Mercury",
+            "lord_strength": "Weak",
+            "malefic_count": 1,
+            "malefic_planets": [
+              "Mars"
+            ],
+            "occupant_planets": [
+              "Mars"
+            ],
+            "sandhi_planets": [],
+            "total_influences": 2
+          },
+          "4": {
+            "aspecting_planets": [],
+            "benefic_count": 3,
+            "benefic_planets": [
+              "Venus (Lord)",
+              "Mercury",
+              "Venus"
+            ],
+            "bhava_bala_class": "Moderate",
+            "bhava_cusp": 202.32,
+            "bhava_number": 4,
+            "dominant_influence": "Benefic",
+            "has_sandhi": false,
+            "lord": "Venus",
+            "lord_strength": "Weak",
+            "malefic_count": 1,
+            "malefic_planets": [
+              "Sun"
+            ],
+            "occupant_planets": [
+              "Sun",
+              "Mercury",
+              "Venus"
+            ],
+            "sandhi_planets": [],
+            "total_influences": 4
+          },
+          "5": {
+            "aspecting_planets": [
+              "Jupiter"
+            ],
+            "benefic_count": 1.8,
+            "benefic_planets": [
+              "Moon",
+              "Jupiter (Aspect)"
+            ],
+            "bhava_bala_class": "Moderate",
+            "bhava_cusp": 232.32,
+            "bhava_number": 5,
+            "dominant_influence": "Benefic",
+            "has_sandhi": false,
+            "lord": "Mars",
+            "lord_strength": "Weak",
+            "malefic_count": 1,
+            "malefic_planets": [
+              "Mars (Lord)"
+            ],
+            "occupant_planets": [
+              "Moon"
+            ],
+            "sandhi_planets": [],
+            "total_influences": 3
+          },
+          "6": {
+            "aspecting_planets": [
+              "Mars"
+            ],
+            "benefic_count": 1,
+            "benefic_planets": [
+              "Jupiter (Lord)"
+            ],
+            "bhava_bala_class": "Moderate",
+            "bhava_cusp": 262.32,
+            "bhava_number": 6,
+            "dominant_influence": "Benefic",
+            "has_sandhi": false,
+            "lord": "Jupiter",
+            "lord_strength": "Weak",
+            "malefic_count": 0.8,
+            "malefic_planets": [
+              "Mars (Aspect)"
+            ],
+            "occupant_planets": [],
+            "sandhi_planets": [],
+            "total_influences": 2
+          },
+          "7": {
+            "aspecting_planets": [
+              "Jupiter"
+            ],
+            "benefic_count": 0.8,
+            "benefic_planets": [
+              "Jupiter (Aspect)"
+            ],
+            "bhava_bala_class": "Weak",
+            "bhava_cusp": 292.32,
+            "bhava_number": 7,
+            "dominant_influence": "Malefic",
+            "has_sandhi": false,
+            "lord": "Saturn",
+            "lord_strength": "Weak",
+            "malefic_count": 1,
+            "malefic_planets": [
+              "Saturn (Lord)"
+            ],
+            "occupant_planets": [],
+            "sandhi_planets": [],
+            "total_influences": 2
+          },
+          "8": {
+            "aspecting_planets": [],
+            "benefic_count": 0,
+            "benefic_planets": [],
+            "bhava_bala_class": "Weak",
+            "bhava_cusp": 322.32,
+            "bhava_number": 8,
+            "dominant_influence": "Malefic",
+            "has_sandhi": false,
+            "lord": "Saturn",
+            "lord_strength": "Weak",
+            "malefic_count": 1,
+            "malefic_planets": [
+              "Saturn (Lord)"
+            ],
+            "occupant_planets": [],
+            "sandhi_planets": [],
+            "total_influences": 1
+          },
+          "9": {
+            "aspecting_planets": [
+              "Mars",
+              "Jupiter"
+            ],
+            "benefic_count": 1.8,
+            "benefic_planets": [
+              "Jupiter (Lord)",
+              "Jupiter (Aspect)"
+            ],
+            "bhava_bala_class": "Moderate",
+            "bhava_cusp": 352.32,
+            "bhava_number": 9,
+            "dominant_influence": "Benefic",
+            "has_sandhi": false,
+            "lord": "Jupiter",
+            "lord_strength": "Weak",
+            "malefic_count": 0.8,
+            "malefic_planets": [
+              "Mars (Aspect)"
+            ],
+            "occupant_planets": [],
+            "sandhi_planets": [],
+            "total_influences": 3
+          },
+          "10": {
+            "aspecting_planets": [
+              "Sun",
+              "Mercury"
+            ],
+            "benefic_count": 0.8,
+            "benefic_planets": [
+              "Mercury (Aspect)"
+            ],
+            "bhava_bala_class": "Weak",
+            "bhava_cusp": 22.32,
+            "bhava_number": 10,
+            "dominant_influence": "Malefic",
+            "has_sandhi": false,
+            "lord": "Mars",
+            "lord_strength": "Weak",
+            "malefic_count": 1.8,
+            "malefic_planets": [
+              "Mars (Lord)",
+              "Sun (Aspect)"
+            ],
+            "occupant_planets": [],
+            "sandhi_planets": [],
+            "total_influences": 3
+          },
+          "11": {
+            "aspecting_planets": [],
+            "benefic_count": 1,
+            "benefic_planets": [
+              "Venus (Lord)"
+            ],
+            "bhava_bala_class": "Weak",
+            "bhava_cusp": 52.32,
+            "bhava_number": 11,
+            "dominant_influence": "Malefic",
+            "has_sandhi": false,
+            "lord": "Venus",
+            "lord_strength": "Weak",
+            "malefic_count": 1,
+            "malefic_planets": [
+              "Saturn"
+            ],
+            "occupant_planets": [
+              "Saturn"
+            ],
+            "sandhi_planets": [],
+            "total_influences": 2
+          },
+          "12": {
+            "aspecting_planets": [
+              "Mars"
+            ],
+            "benefic_count": 1,
+            "benefic_planets": [
+              "Mercury (Lord)"
+            ],
+            "bhava_bala_class": "Moderate",
+            "bhava_cusp": 82.32,
+            "bhava_number": 12,
+            "dominant_influence": "Benefic",
+            "has_sandhi": false,
+            "lord": "Mercury",
+            "lord_strength": "Weak",
+            "malefic_count": 0.8,
+            "malefic_planets": [
+              "Mars (Aspect)"
+            ],
+            "occupant_planets": [],
+            "sandhi_planets": [],
+            "total_influences": 2
+          }
+        },
+        "bhava_phala_evaluations": {
+          "1": {
+            "benefic_count": 2,
+            "bhava_bala_class": "Moderate",
+            "bhava_number": 1,
+            "indicators": [
+              "Weak lord Moon delays results",
+              "Occupied by: Jupiter"
+            ],
+            "malefic_count": 0,
+            "outcome_description": "Desires related to self, personality, vitality may not fully materialize despite efforts.",
+            "outcome_type": "Desire without fulfillment"
+          },
+          "2": {
+            "benefic_count": 0,
+            "bhava_bala_class": "Weak",
+            "bhava_number": 2,
+            "indicators": [
+              "Weak lord Sun delays results",
+              "No planets occupying"
+            ],
+            "malefic_count": 1,
+            "outcome_description": "There may be losses or denial regarding wealth, family, speech. Lord is weak.",
+            "outcome_type": "Loss / denial"
+          },
+          "3": {
+            "benefic_count": 1,
+            "bhava_bala_class": "Weak",
+            "bhava_number": 3,
+            "indicators": [
+              "Weak lord Mercury delays results",
+              "Occupied by: Mars"
+            ],
+            "malefic_count": 1,
+            "outcome_description": "There may be losses or denial regarding courage, siblings, communication. Lord is weak.",
+            "outcome_type": "Loss / denial"
+          },
+          "4": {
+            "benefic_count": 3,
+            "bhava_bala_class": "Moderate",
+            "bhava_number": 4,
+            "indicators": [
+              "Weak lord Venus delays results",
+              "Occupied by: Sun, Mercury, Venus"
+            ],
+            "malefic_count": 1,
+            "outcome_description": "Desires related to home, mother, happiness may not fully materialize despite efforts.",
+            "outcome_type": "Desire without fulfillment"
+          },
+          "5": {
+            "benefic_count": 1.8,
+            "bhava_bala_class": "Moderate",
+            "bhava_number": 5,
+            "indicators": [
+              "Weak lord Mars delays results",
+              "Occupied by: Moon",
+              "Aspected by: Jupiter"
+            ],
+            "malefic_count": 1,
+            "outcome_description": "Desires related to intelligence, children, creativity may not fully materialize despite efforts.",
+            "outcome_type": "Desire without fulfillment"
+          },
+          "6": {
+            "benefic_count": 1,
+            "bhava_bala_class": "Moderate",
+            "bhava_number": 6,
+            "indicators": [
+              "Weak lord Jupiter delays results",
+              "No planets occupying",
+              "Aspected by: Mars"
+            ],
+            "malefic_count": 0.8,
+            "outcome_description": "Desires related to health, enemies, service may not fully materialize despite efforts.",
+            "outcome_type": "Desire without fulfillment"
+          },
+          "7": {
+            "benefic_count": 0.8,
+            "bhava_bala_class": "Weak",
+            "bhava_number": 7,
+            "indicators": [
+              "Weak lord Saturn delays results",
+              "No planets occupying",
+              "Aspected by: Jupiter"
+            ],
+            "malefic_count": 1,
+            "outcome_description": "There may be losses or denial regarding marriage, partnerships, business. Lord is weak.",
+            "outcome_type": "Loss / denial"
+          },
+          "8": {
+            "benefic_count": 0,
+            "bhava_bala_class": "Weak",
+            "bhava_number": 8,
+            "indicators": [
+              "Weak lord Saturn delays results",
+              "No planets occupying"
+            ],
+            "malefic_count": 1,
+            "outcome_description": "There may be losses or denial regarding longevity, inheritance, transformation. Lord is weak.",
+            "outcome_type": "Loss / denial"
+          },
+          "9": {
+            "benefic_count": 1.8,
+            "bhava_bala_class": "Moderate",
+            "bhava_number": 9,
+            "indicators": [
+              "Weak lord Jupiter delays results",
+              "No planets occupying",
+              "Aspected by: Mars, Jupiter"
+            ],
+            "malefic_count": 0.8,
+            "outcome_description": "Desires related to fortune, father, spirituality may not fully materialize despite efforts.",
+            "outcome_type": "Desire without fulfillment"
+          },
+          "10": {
+            "benefic_count": 0.8,
+            "bhava_bala_class": "Weak",
+            "bhava_number": 10,
+            "indicators": [
+              "Weak lord Mars delays results",
+              "No planets occupying",
+              "Aspected by: Sun, Mercury"
+            ],
+            "malefic_count": 1.8,
+            "outcome_description": "There may be losses or denial regarding career, status, authority. Lord is weak.",
+            "outcome_type": "Loss / denial"
+          },
+          "11": {
+            "benefic_count": 1,
+            "bhava_bala_class": "Weak",
+            "bhava_number": 11,
+            "indicators": [
+              "Weak lord Venus delays results",
+              "Occupied by: Saturn"
+            ],
+            "malefic_count": 1,
+            "outcome_description": "There may be losses or denial regarding gains, aspirations, friends. Lord is weak.",
+            "outcome_type": "Loss / denial"
+          },
+          "12": {
+            "benefic_count": 1,
+            "bhava_bala_class": "Moderate",
+            "bhava_number": 12,
+            "indicators": [
+              "Weak lord Mercury delays results",
+              "No planets occupying",
+              "Aspected by: Mars"
+            ],
+            "malefic_count": 0.8,
+            "outcome_description": "Desires related to losses, spirituality, liberation may not fully materialize despite efforts.",
+            "outcome_type": "Desire without fulfillment"
+          }
+        },
+        "summary": {
+          "evaluation_method": "sripati_degree_based",
+          "outcome_distribution": {
+            "Desire without fulfillment": 6,
+            "Loss / denial": 6
+          },
+          "strength_distribution": {
+            "Moderate": 6,
+            "Weak": 6
+          },
+          "strongest_houses": [
+            1,
+            4,
+            5
+          ],
+          "total_bhavas_evaluated": 12,
+          "weakest_houses": [
+            8,
+            10,
+            11
+          ]
+        }
+      },
+      "success": true
+    },
+    "bhava_kundali": [
+      {
+        "bhava_number": 1,
+        "center_longitude": 112.32,
+        "end_longitude": 127.32,
+        "is_lagna_bhava": true,
+        "lord": "Moon",
+        "planet_count": 1,
+        "planets_in_bhava": [
+          {
+            "longitude": 113.08,
+            "name": "Jupiter"
+          }
+        ],
+        "planets_in_sandhi": [],
+        "sign": 4,
+        "sign_name": "Cancer",
+        "start_longitude": 97.32,
+        "wraps_zero": false
+      },
+      {
+        "bhava_number": 2,
+        "center_longitude": 142.32,
+        "end_longitude": 157.32,
+        "is_lagna_bhava": false,
+        "lord": "Sun",
+        "planet_count": 0,
+        "planets_in_bhava": [],
+        "planets_in_sandhi": [],
+        "sign": 5,
+        "sign_name": "Leo",
+        "start_longitude": 127.32,
+        "wraps_zero": false
+      },
+      {
+        "bhava_number": 3,
+        "center_longitude": 172.32,
+        "end_longitude": 187.32,
+        "is_lagna_bhava": false,
+        "lord": "Mercury",
+        "planet_count": 1,
+        "planets_in_bhava": [
+          {
+            "longitude": 170.83,
+            "name": "Mars"
+          }
+        ],
+        "planets_in_sandhi": [],
+        "sign": 6,
+        "sign_name": "Virgo",
+        "start_longitude": 157.32,
+        "wraps_zero": false
+      },
+      {
+        "bhava_number": 4,
+        "center_longitude": 202.32,
+        "end_longitude": 217.32,
+        "is_lagna_bhava": false,
+        "lord": "Venus",
+        "planet_count": 3,
+        "planets_in_bhava": [
+          {
+            "longitude": 201.29,
+            "name": "Sun"
+          },
+          {
+            "longitude": 197.39,
+            "name": "Mercury"
+          },
+          {
+            "longitude": 189.81,
+            "name": "Venus"
+          }
+        ],
+        "planets_in_sandhi": [],
+        "sign": 7,
+        "sign_name": "Libra",
+        "start_longitude": 187.32,
+        "wraps_zero": false
+      },
+      {
+        "bhava_number": 5,
+        "center_longitude": 232.32,
+        "end_longitude": 247.32,
+        "is_lagna_bhava": false,
+        "lord": "Mars",
+        "planet_count": 2,
+        "planets_in_bhava": [
+          {
+            "longitude": 241.26,
+            "name": "Moon"
+          },
+          {
+            "longitude": 226.01,
+            "name": "Ketu"
+          }
+        ],
+        "planets_in_sandhi": [],
+        "sign": 8,
+        "sign_name": "Scorpio",
+        "start_longitude": 217.32,
+        "wraps_zero": false
+      },
+      {
+        "bhava_number": 6,
+        "center_longitude": 262.32,
+        "end_longitude": 277.32,
+        "is_lagna_bhava": false,
+        "lord": "Jupiter",
+        "planet_count": 0,
+        "planets_in_bhava": [],
+        "planets_in_sandhi": [],
+        "sign": 9,
+        "sign_name": "Sagittarius",
+        "start_longitude": 247.32,
+        "wraps_zero": false
+      },
+      {
+        "bhava_number": 7,
+        "center_longitude": 292.32,
+        "end_longitude": 307.32,
+        "is_lagna_bhava": false,
+        "lord": "Saturn",
+        "planet_count": 0,
+        "planets_in_bhava": [],
+        "planets_in_sandhi": [],
+        "sign": 10,
+        "sign_name": "Capricorn",
+        "start_longitude": 277.32,
+        "wraps_zero": false
+      },
+      {
+        "bhava_number": 8,
+        "center_longitude": 322.32,
+        "end_longitude": 337.32,
+        "is_lagna_bhava": false,
+        "lord": "Saturn",
+        "planet_count": 0,
+        "planets_in_bhava": [],
+        "planets_in_sandhi": [],
+        "sign": 11,
+        "sign_name": "Aquarius",
+        "start_longitude": 307.32,
+        "wraps_zero": false
+      },
+      {
+        "bhava_number": 9,
+        "center_longitude": 352.32,
+        "end_longitude": 7.32,
+        "is_lagna_bhava": false,
+        "lord": "Jupiter",
+        "planet_count": 0,
+        "planets_in_bhava": [],
+        "planets_in_sandhi": [],
+        "sign": 12,
+        "sign_name": "Pisces",
+        "start_longitude": 337.32,
+        "wraps_zero": true
+      },
+      {
+        "bhava_number": 10,
+        "center_longitude": 22.32,
+        "end_longitude": 37.32,
+        "is_lagna_bhava": false,
+        "lord": "Mars",
+        "planet_count": 0,
+        "planets_in_bhava": [],
+        "planets_in_sandhi": [],
+        "sign": 1,
+        "sign_name": "Aries",
+        "start_longitude": 7.32,
+        "wraps_zero": false
+      },
+      {
+        "bhava_number": 11,
+        "center_longitude": 52.32,
+        "end_longitude": 67.32,
+        "is_lagna_bhava": false,
+        "lord": "Venus",
+        "planet_count": 2,
+        "planets_in_bhava": [
+          {
+            "longitude": 64.52,
+            "name": "Saturn"
+          },
+          {
+            "longitude": 46.01,
+            "name": "Rahu"
+          }
+        ],
+        "planets_in_sandhi": [],
+        "sign": 2,
+        "sign_name": "Taurus",
+        "start_longitude": 37.32,
+        "wraps_zero": false
+      },
+      {
+        "bhava_number": 12,
+        "center_longitude": 82.32,
+        "end_longitude": 97.32,
+        "is_lagna_bhava": false,
+        "lord": "Mercury",
+        "planet_count": 0,
+        "planets_in_bhava": [],
+        "planets_in_sandhi": [],
+        "sign": 3,
+        "sign_name": "Gemini",
+        "start_longitude": 67.32,
+        "wraps_zero": false
+      }
+    ],
+    "current_dasha": [
+      {
+        "end": "10/03/2029 16:21:32",
+        "lord": "Venus",
+        "start": "10/03/2009 13:18:17",
+        "type": "Mahadasha"
+      },
+      {
+        "end": "09/01/2028 13:10:51",
+        "lord": "Mercury",
+        "start": "10/03/2025 15:44:53",
+        "type": "Bhukti"
+      },
+      {
+        "end": "25/03/2026 02:48:24",
+        "lord": "Venus",
+        "start": "03/10/2025 15:14:05",
+        "type": "Pratyantar"
+      },
+      {
+        "end": "22/01/2026 07:27:36",
+        "lord": "Jupiter",
+        "start": "30/12/2025 07:31:02",
+        "type": "Sookshma"
+      },
+      {
+        "end": "09/01/2026 06:41:33",
+        "lord": "Mercury",
+        "start": "06/01/2026 00:30:02",
+        "type": "Prana"
+      }
+    ],
+    "shadbala": {
+      "results": {
+        "Jupiter": {
+          "components": {
+            "chesta_bala": 15,
+            "dig_bala": 60,
+            "drik_bala": 20,
+            "kala_bala": 30,
+            "naisargika_bala": 34.29,
+            "sthana_bala": 171.47
+          },
+          "planet": "Jupiter",
+          "rupa": 5.51,
+          "total_shadbala": 330.76
+        },
+        "Mars": {
+          "components": {
+            "chesta_bala": 30,
+            "dig_bala": 20,
+            "drik_bala": 30,
+            "kala_bala": 30,
+            "naisargika_bala": 17.14,
+            "sthana_bala": 67.61
+          },
+          "planet": "Mars",
+          "rupa": 3.25,
+          "total_shadbala": 194.75
+        },
+        "Mercury": {
+          "components": {
+            "chesta_bala": 45,
+            "dig_bala": 40,
+            "drik_bala": 60,
+            "kala_bala": 45,
+            "naisargika_bala": 25.71,
+            "sthana_bala": 111.7
+          },
+          "planet": "Mercury",
+          "rupa": 5.46,
+          "total_shadbala": 327.41
+        },
+        "Moon": {
+          "components": {
+            "chesta_bala": 30,
+            "dig_bala": 50,
+            "drik_bala": 15,
+            "kala_bala": 75,
+            "naisargika_bala": 51.43,
+            "sthana_bala": 65.67
+          },
+          "planet": "Moon",
+          "rupa": 4.79,
+          "total_shadbala": 287.1
+        },
+        "Saturn": {
+          "components": {
+            "chesta_bala": 60,
+            "dig_bala": 20,
+            "drik_bala": 40,
+            "kala_bala": 45,
+            "naisargika_bala": 8.57,
+            "sthana_bala": 77.34
+          },
+          "planet": "Saturn",
+          "rupa": 4.18,
+          "total_shadbala": 250.91
+        },
+        "Sun": {
+          "components": {
+            "chesta_bala": 30,
+            "dig_bala": 10,
+            "drik_bala": 45,
+            "kala_bala": 0,
+            "naisargika_bala": 60,
+            "sthana_bala": 46.26
+          },
+          "planet": "Sun",
+          "rupa": 3.19,
+          "total_shadbala": 191.26
+        },
+        "Venus": {
+          "components": {
+            "chesta_bala": 60,
+            "dig_bala": 50,
+            "drik_bala": 45,
+            "kala_bala": 105,
+            "naisargika_bala": 42.86,
+            "sthana_bala": 64.27
+          },
+          "planet": "Venus",
+          "rupa": 6.12,
+          "total_shadbala": 367.13
+        },
+        "summary": {
+          "average_shadbala": 278.47,
+          "calculation_method": "sripati_paddhati",
+          "planets_analyzed": [
+            "Sun",
+            "Moon",
+            "Mars",
+            "Mercury",
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "total_shadbala": 1949.32
+        }
+      },
+      "success": true
+    },
+    "shodashavarga_charts": {
+      "D1": {
+        "chart_name": "Rasi Chart (D1)",
+        "planetary_data": [
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 112.3169866472398,
+            "planet": "Lagna",
+            "rasi_index": 3,
+            "sign": "Cancer"
+          },
+          {
+            "deg": 0,
+            "house": 4,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 201.2893548127345,
+            "planet": "Sun",
+            "rasi_index": 6,
+            "sign": "Libra"
+          },
+          {
+            "deg": 0,
+            "house": 6,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 241.26329278694632,
+            "planet": "Moon",
+            "rasi_index": 8,
+            "sign": "Sagittarius"
+          },
+          {
+            "deg": 0,
+            "house": 3,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 170.83112838049732,
+            "planet": "Mars",
+            "rasi_index": 5,
+            "sign": "Virgo"
+          },
+          {
+            "deg": 0,
+            "house": 4,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 197.3865047780187,
+            "planet": "Mercury",
+            "rasi_index": 6,
+            "sign": "Libra"
+          },
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 113.07654673428557,
+            "planet": "Jupiter",
+            "rasi_index": 3,
+            "sign": "Cancer"
+          },
+          {
+            "deg": 0,
+            "house": 4,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 189.81238472961775,
+            "planet": "Venus",
+            "rasi_index": 6,
+            "sign": "Libra"
+          },
+          {
+            "deg": 0,
+            "house": 12,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 64.52252013890603,
+            "planet": "Saturn",
+            "rasi_index": 2,
+            "sign": "Gemini"
+          },
+          {
+            "deg": 0,
+            "house": 11,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 46.00794751782394,
+            "planet": "Rahu",
+            "rasi_index": 1,
+            "sign": "Taurus"
+          },
+          {
+            "deg": 0,
+            "house": 5,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 226.00794751782394,
+            "planet": "Ketu",
+            "rasi_index": 7,
+            "sign": "Scorpio"
+          }
+        ]
+      },
+      "D10": {
+        "chart_name": "Dasamsa Chart (D10)",
+        "planetary_data": [
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 202.3169866472398,
+            "planet": "Lagna",
+            "rasi_index": 6,
+            "sign": "Libra"
+          },
+          {
+            "deg": 0,
+            "house": 8,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 51.2893548127345,
+            "planet": "Sun",
+            "rasi_index": 1,
+            "sign": "Taurus"
+          },
+          {
+            "deg": 0,
+            "house": 3,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 241.26329278694632,
+            "planet": "Moon",
+            "rasi_index": 8,
+            "sign": "Sagittarius"
+          },
+          {
+            "deg": 0,
+            "house": 2,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 230.83112838049732,
+            "planet": "Mars",
+            "rasi_index": 7,
+            "sign": "Scorpio"
+          },
+          {
+            "deg": 0,
+            "house": 6,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 347.38650477801866,
+            "planet": "Mercury",
+            "rasi_index": 11,
+            "sign": "Pisces"
+          },
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 203.07654673428556,
+            "planet": "Jupiter",
+            "rasi_index": 6,
+            "sign": "Libra"
+          },
+          {
+            "deg": 0,
+            "house": 4,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 279.81238472961775,
+            "planet": "Venus",
+            "rasi_index": 9,
+            "sign": "Capricorn"
+          },
+          {
+            "deg": 0,
+            "house": 10,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 94.52252013890603,
+            "planet": "Saturn",
+            "rasi_index": 3,
+            "sign": "Cancer"
+          },
+          {
+            "deg": 0,
+            "house": 9,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 76.00794751782394,
+            "planet": "Rahu",
+            "rasi_index": 2,
+            "sign": "Gemini"
+          },
+          {
+            "deg": 0,
+            "house": 3,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 226.00794751782394,
+            "planet": "Ketu",
+            "rasi_index": 8,
+            "sign": "Sagittarius"
+          }
+        ]
+      },
+      "D11": {
+        "chart_name": "Rudramsa Chart (D11)",
+        "planetary_data": [
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 112.3169866472398,
+            "planet": "Lagna",
+            "rasi_index": 3,
+            "sign": "Cancer"
+          },
+          {
+            "deg": 0,
+            "house": 2,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 141.2893548127345,
+            "planet": "Sun",
+            "rasi_index": 4,
+            "sign": "Leo"
+          },
+          {
+            "deg": 0,
+            "house": 9,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 331.2632927869463,
+            "planet": "Moon",
+            "rasi_index": 11,
+            "sign": "Pisces"
+          },
+          {
+            "deg": 0,
+            "house": 2,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 140.83112838049732,
+            "planet": "Mars",
+            "rasi_index": 4,
+            "sign": "Leo"
+          },
+          {
+            "deg": 0,
+            "house": 3,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 167.3865047780187,
+            "planet": "Mercury",
+            "rasi_index": 5,
+            "sign": "Virgo"
+          },
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 113.07654673428557,
+            "planet": "Jupiter",
+            "rasi_index": 3,
+            "sign": "Cancer"
+          },
+          {
+            "deg": 0,
+            "house": 6,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 249.81238472961775,
+            "planet": "Venus",
+            "rasi_index": 8,
+            "sign": "Sagittarius"
+          },
+          {
+            "deg": 0,
+            "house": 8,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 304.52252013890603,
+            "planet": "Saturn",
+            "rasi_index": 10,
+            "sign": "Aquarius"
+          },
+          {
+            "deg": 0,
+            "house": 4,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 196.00794751782394,
+            "planet": "Rahu",
+            "rasi_index": 6,
+            "sign": "Libra"
+          },
+          {
+            "deg": 0,
+            "house": 4,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 226.00794751782394,
+            "planet": "Ketu",
+            "rasi_index": 6,
+            "sign": "Libra"
+          }
+        ]
+      },
+      "D12": {
+        "chart_name": "Dwadasamsa Chart (D12)",
+        "planetary_data": [
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 352.3169866472398,
+            "planet": "Lagna",
+            "rasi_index": 11,
+            "sign": "Pisces"
+          },
+          {
+            "deg": 0,
+            "house": 4,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 81.2893548127345,
+            "planet": "Sun",
+            "rasi_index": 2,
+            "sign": "Gemini"
+          },
+          {
+            "deg": 0,
+            "house": 10,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 241.26329278694632,
+            "planet": "Moon",
+            "rasi_index": 8,
+            "sign": "Sagittarius"
+          },
+          {
+            "deg": 0,
+            "house": 3,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 50.83112838049732,
+            "planet": "Mars",
+            "rasi_index": 1,
+            "sign": "Taurus"
+          },
+          {
+            "deg": 0,
+            "house": 2,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 17.38650477801869,
+            "planet": "Mercury",
+            "rasi_index": 0,
+            "sign": "Aries"
+          },
+          {
+            "deg": 0,
+            "house": 2,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 23.07654673428557,
+            "planet": "Jupiter",
+            "rasi_index": 0,
+            "sign": "Aries"
+          },
+          {
+            "deg": 0,
+            "house": 11,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 279.81238472961775,
+            "planet": "Venus",
+            "rasi_index": 9,
+            "sign": "Capricorn"
+          },
+          {
+            "deg": 0,
+            "house": 5,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 94.52252013890603,
+            "planet": "Saturn",
+            "rasi_index": 3,
+            "sign": "Cancer"
+          },
+          {
+            "deg": 0,
+            "house": 9,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 226.00794751782394,
+            "planet": "Rahu",
+            "rasi_index": 7,
+            "sign": "Scorpio"
+          },
+          {
+            "deg": 0,
+            "house": 3,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 226.00794751782394,
+            "planet": "Ketu",
+            "rasi_index": 1,
+            "sign": "Taurus"
+          }
+        ]
+      },
+      "D13": {
+        "chart_name": "Trayodasamsa Chart (D13)",
+        "planetary_data": [
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 112.3169866472398,
+            "planet": "Lagna",
+            "rasi_index": 3,
+            "sign": "Cancer"
+          },
+          {
+            "deg": 0,
+            "house": 4,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 201.2893548127345,
+            "planet": "Sun",
+            "rasi_index": 6,
+            "sign": "Libra"
+          },
+          {
+            "deg": 0,
+            "house": 6,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 241.26329278694632,
+            "planet": "Moon",
+            "rasi_index": 8,
+            "sign": "Sagittarius"
+          },
+          {
+            "deg": 0,
+            "house": 3,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 170.83112838049732,
+            "planet": "Mars",
+            "rasi_index": 5,
+            "sign": "Virgo"
+          },
+          {
+            "deg": 0,
+            "house": 4,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 197.3865047780187,
+            "planet": "Mercury",
+            "rasi_index": 6,
+            "sign": "Libra"
+          },
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 113.07654673428557,
+            "planet": "Jupiter",
+            "rasi_index": 3,
+            "sign": "Cancer"
+          },
+          {
+            "deg": 0,
+            "house": 4,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 189.81238472961775,
+            "planet": "Venus",
+            "rasi_index": 6,
+            "sign": "Libra"
+          },
+          {
+            "deg": 0,
+            "house": 12,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 64.52252013890603,
+            "planet": "Saturn",
+            "rasi_index": 2,
+            "sign": "Gemini"
+          },
+          {
+            "deg": 0,
+            "house": 11,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 46.00794751782394,
+            "planet": "Rahu",
+            "rasi_index": 1,
+            "sign": "Taurus"
+          },
+          {
+            "deg": 0,
+            "house": 5,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 226.00794751782394,
+            "planet": "Ketu",
+            "rasi_index": 7,
+            "sign": "Scorpio"
+          }
+        ]
+      },
+      "D14": {
+        "chart_name": "Chaturdasamsa Chart (D14)",
+        "planetary_data": [
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 112.3169866472398,
+            "planet": "Lagna",
+            "rasi_index": 3,
+            "sign": "Cancer"
+          },
+          {
+            "deg": 0,
+            "house": 4,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 201.2893548127345,
+            "planet": "Sun",
+            "rasi_index": 6,
+            "sign": "Libra"
+          },
+          {
+            "deg": 0,
+            "house": 6,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 241.26329278694632,
+            "planet": "Moon",
+            "rasi_index": 8,
+            "sign": "Sagittarius"
+          },
+          {
+            "deg": 0,
+            "house": 3,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 170.83112838049732,
+            "planet": "Mars",
+            "rasi_index": 5,
+            "sign": "Virgo"
+          },
+          {
+            "deg": 0,
+            "house": 4,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 197.3865047780187,
+            "planet": "Mercury",
+            "rasi_index": 6,
+            "sign": "Libra"
+          },
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 113.07654673428557,
+            "planet": "Jupiter",
+            "rasi_index": 3,
+            "sign": "Cancer"
+          },
+          {
+            "deg": 0,
+            "house": 4,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 189.81238472961775,
+            "planet": "Venus",
+            "rasi_index": 6,
+            "sign": "Libra"
+          },
+          {
+            "deg": 0,
+            "house": 12,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 64.52252013890603,
+            "planet": "Saturn",
+            "rasi_index": 2,
+            "sign": "Gemini"
+          },
+          {
+            "deg": 0,
+            "house": 11,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 46.00794751782394,
+            "planet": "Rahu",
+            "rasi_index": 1,
+            "sign": "Taurus"
+          },
+          {
+            "deg": 0,
+            "house": 5,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 226.00794751782394,
+            "planet": "Ketu",
+            "rasi_index": 7,
+            "sign": "Scorpio"
+          }
+        ]
+      },
+      "D15": {
+        "chart_name": "Panchadasamsa Chart (D15)",
+        "planetary_data": [
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 112.3169866472398,
+            "planet": "Lagna",
+            "rasi_index": 3,
+            "sign": "Cancer"
+          },
+          {
+            "deg": 0,
+            "house": 4,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 201.2893548127345,
+            "planet": "Sun",
+            "rasi_index": 6,
+            "sign": "Libra"
+          },
+          {
+            "deg": 0,
+            "house": 6,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 241.26329278694632,
+            "planet": "Moon",
+            "rasi_index": 8,
+            "sign": "Sagittarius"
+          },
+          {
+            "deg": 0,
+            "house": 3,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 170.83112838049732,
+            "planet": "Mars",
+            "rasi_index": 5,
+            "sign": "Virgo"
+          },
+          {
+            "deg": 0,
+            "house": 4,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 197.3865047780187,
+            "planet": "Mercury",
+            "rasi_index": 6,
+            "sign": "Libra"
+          },
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 113.07654673428557,
+            "planet": "Jupiter",
+            "rasi_index": 3,
+            "sign": "Cancer"
+          },
+          {
+            "deg": 0,
+            "house": 4,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 189.81238472961775,
+            "planet": "Venus",
+            "rasi_index": 6,
+            "sign": "Libra"
+          },
+          {
+            "deg": 0,
+            "house": 12,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 64.52252013890603,
+            "planet": "Saturn",
+            "rasi_index": 2,
+            "sign": "Gemini"
+          },
+          {
+            "deg": 0,
+            "house": 11,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 46.00794751782394,
+            "planet": "Rahu",
+            "rasi_index": 1,
+            "sign": "Taurus"
+          },
+          {
+            "deg": 0,
+            "house": 5,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 226.00794751782394,
+            "planet": "Ketu",
+            "rasi_index": 7,
+            "sign": "Scorpio"
+          }
+        ]
+      },
+      "D16": {
+        "chart_name": "Shodasamsa Chart (D16)",
+        "planetary_data": [
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 352.3169866472398,
+            "planet": "Lagna",
+            "rasi_index": 11,
+            "sign": "Pisces"
+          },
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 351.2893548127345,
+            "planet": "Sun",
+            "rasi_index": 11,
+            "sign": "Pisces"
+          },
+          {
+            "deg": 0,
+            "house": 10,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 241.26329278694632,
+            "planet": "Moon",
+            "rasi_index": 8,
+            "sign": "Sagittarius"
+          },
+          {
+            "deg": 0,
+            "house": 9,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 230.83112838049732,
+            "planet": "Mars",
+            "rasi_index": 7,
+            "sign": "Scorpio"
+          },
+          {
+            "deg": 0,
+            "house": 11,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 287.38650477801866,
+            "planet": "Mercury",
+            "rasi_index": 9,
+            "sign": "Capricorn"
+          },
+          {
+            "deg": 0,
+            "house": 2,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 23.07654673428557,
+            "planet": "Jupiter",
+            "rasi_index": 0,
+            "sign": "Aries"
+          },
+          {
+            "deg": 0,
+            "house": 7,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 159.81238472961775,
+            "planet": "Venus",
+            "rasi_index": 5,
+            "sign": "Virgo"
+          },
+          {
+            "deg": 0,
+            "house": 12,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 304.52252013890603,
+            "planet": "Saturn",
+            "rasi_index": 10,
+            "sign": "Aquarius"
+          },
+          {
+            "deg": 0,
+            "house": 2,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 16.007947517823943,
+            "planet": "Rahu",
+            "rasi_index": 0,
+            "sign": "Aries"
+          },
+          {
+            "deg": 0,
+            "house": 2,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 226.00794751782394,
+            "planet": "Ketu",
+            "rasi_index": 0,
+            "sign": "Aries"
+          }
+        ]
+      },
+      "D2": {
+        "chart_name": "Hora Chart (D2)",
+        "planetary_data": [
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 142.3169866472398,
+            "planet": "Lagna",
+            "rasi_index": 4,
+            "sign": "Leo"
+          },
+          {
+            "deg": 0,
+            "house": 12,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 111.2893548127345,
+            "planet": "Sun",
+            "rasi_index": 3,
+            "sign": "Cancer"
+          },
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 121.26329278694632,
+            "planet": "Moon",
+            "rasi_index": 4,
+            "sign": "Leo"
+          },
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 140.83112838049732,
+            "planet": "Mars",
+            "rasi_index": 4,
+            "sign": "Leo"
+          },
+          {
+            "deg": 0,
+            "house": 12,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 107.38650477801869,
+            "planet": "Mercury",
+            "rasi_index": 3,
+            "sign": "Cancer"
+          },
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 143.07654673428556,
+            "planet": "Jupiter",
+            "rasi_index": 4,
+            "sign": "Leo"
+          },
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 129.81238472961775,
+            "planet": "Venus",
+            "rasi_index": 4,
+            "sign": "Leo"
+          },
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 124.52252013890603,
+            "planet": "Saturn",
+            "rasi_index": 4,
+            "sign": "Leo"
+          },
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 136.00794751782394,
+            "planet": "Rahu",
+            "rasi_index": 4,
+            "sign": "Leo"
+          },
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 226.00794751782394,
+            "planet": "Ketu",
+            "rasi_index": 4,
+            "sign": "Leo"
+          }
+        ]
+      },
+      "D20": {
+        "chart_name": "Vimsamsa Chart (D20)",
+        "planetary_data": [
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 82.3169866472398,
+            "planet": "Lagna",
+            "rasi_index": 2,
+            "sign": "Gemini"
+          },
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 81.2893548127345,
+            "planet": "Sun",
+            "rasi_index": 2,
+            "sign": "Gemini"
+          },
+          {
+            "deg": 0,
+            "house": 3,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 121.26329278694632,
+            "planet": "Moon",
+            "rasi_index": 4,
+            "sign": "Leo"
+          },
+          {
+            "deg": 0,
+            "house": 4,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 170.83112838049732,
+            "planet": "Mars",
+            "rasi_index": 5,
+            "sign": "Virgo"
+          },
+          {
+            "deg": 0,
+            "house": 10,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 347.38650477801866,
+            "planet": "Mercury",
+            "rasi_index": 11,
+            "sign": "Pisces"
+          },
+          {
+            "deg": 0,
+            "house": 2,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 113.07654673428557,
+            "planet": "Jupiter",
+            "rasi_index": 3,
+            "sign": "Cancer"
+          },
+          {
+            "deg": 0,
+            "house": 5,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 189.81238472961775,
+            "planet": "Venus",
+            "rasi_index": 6,
+            "sign": "Libra"
+          },
+          {
+            "deg": 0,
+            "house": 6,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 214.52252013890603,
+            "planet": "Saturn",
+            "rasi_index": 7,
+            "sign": "Scorpio"
+          },
+          {
+            "deg": 0,
+            "house": 5,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 196.00794751782394,
+            "planet": "Rahu",
+            "rasi_index": 6,
+            "sign": "Libra"
+          },
+          {
+            "deg": 0,
+            "house": 5,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 226.00794751782394,
+            "planet": "Ketu",
+            "rasi_index": 6,
+            "sign": "Libra"
+          }
+        ]
+      },
+      "D24": {
+        "chart_name": "Chaturvimsamsa Chart (D24)",
+        "planetary_data": [
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 262.3169866472398,
+            "planet": "Lagna",
+            "rasi_index": 8,
+            "sign": "Sagittarius"
+          },
+          {
+            "deg": 0,
+            "house": 2,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 291.2893548127345,
+            "planet": "Sun",
+            "rasi_index": 9,
+            "sign": "Capricorn"
+          },
+          {
+            "deg": 0,
+            "house": 10,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 151.26329278694632,
+            "planet": "Moon",
+            "rasi_index": 5,
+            "sign": "Virgo"
+          },
+          {
+            "deg": 0,
+            "house": 12,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 230.83112838049732,
+            "planet": "Mars",
+            "rasi_index": 7,
+            "sign": "Scorpio"
+          },
+          {
+            "deg": 0,
+            "house": 10,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 167.3865047780187,
+            "planet": "Mercury",
+            "rasi_index": 5,
+            "sign": "Virgo"
+          },
+          {
+            "deg": 0,
+            "house": 2,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 293.07654673428556,
+            "planet": "Jupiter",
+            "rasi_index": 9,
+            "sign": "Capricorn"
+          },
+          {
+            "deg": 0,
+            "house": 4,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 339.81238472961775,
+            "planet": "Venus",
+            "rasi_index": 11,
+            "sign": "Pisces"
+          },
+          {
+            "deg": 0,
+            "house": 12,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 214.52252013890603,
+            "planet": "Saturn",
+            "rasi_index": 7,
+            "sign": "Scorpio"
+          },
+          {
+            "deg": 0,
+            "house": 8,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 106.00794751782394,
+            "planet": "Rahu",
+            "rasi_index": 3,
+            "sign": "Cancer"
+          },
+          {
+            "deg": 0,
+            "house": 8,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 226.00794751782394,
+            "planet": "Ketu",
+            "rasi_index": 3,
+            "sign": "Cancer"
+          }
+        ]
+      },
+      "D27": {
+        "chart_name": "Saptavimsamsa Chart (D27)",
+        "planetary_data": [
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 172.3169866472398,
+            "planet": "Lagna",
+            "rasi_index": 5,
+            "sign": "Virgo"
+          },
+          {
+            "deg": 0,
+            "house": 9,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 51.2893548127345,
+            "planet": "Sun",
+            "rasi_index": 1,
+            "sign": "Taurus"
+          },
+          {
+            "deg": 0,
+            "house": 9,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 31.263292786946323,
+            "planet": "Moon",
+            "rasi_index": 1,
+            "sign": "Taurus"
+          },
+          {
+            "deg": 0,
+            "house": 5,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 290.8311283804973,
+            "planet": "Mars",
+            "rasi_index": 9,
+            "sign": "Capricorn"
+          },
+          {
+            "deg": 0,
+            "house": 5,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 287.38650477801866,
+            "planet": "Mercury",
+            "rasi_index": 9,
+            "sign": "Capricorn"
+          },
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 173.07654673428556,
+            "planet": "Jupiter",
+            "rasi_index": 5,
+            "sign": "Virgo"
+          },
+          {
+            "deg": 0,
+            "house": 10,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 69.81238472961775,
+            "planet": "Venus",
+            "rasi_index": 2,
+            "sign": "Gemini"
+          },
+          {
+            "deg": 0,
+            "house": 6,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 304.52252013890603,
+            "planet": "Saturn",
+            "rasi_index": 10,
+            "sign": "Aquarius"
+          },
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 166.00794751782394,
+            "planet": "Rahu",
+            "rasi_index": 5,
+            "sign": "Virgo"
+          },
+          {
+            "deg": 0,
+            "house": 7,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 226.00794751782394,
+            "planet": "Ketu",
+            "rasi_index": 11,
+            "sign": "Pisces"
+          }
+        ]
+      },
+      "D3": {
+        "chart_name": "Drekkana Chart (D3)",
+        "planetary_data": [
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 352.3169866472398,
+            "planet": "Lagna",
+            "rasi_index": 11,
+            "sign": "Pisces"
+          },
+          {
+            "deg": 0,
+            "house": 4,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 81.2893548127345,
+            "planet": "Sun",
+            "rasi_index": 2,
+            "sign": "Gemini"
+          },
+          {
+            "deg": 0,
+            "house": 10,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 241.26329278694632,
+            "planet": "Moon",
+            "rasi_index": 8,
+            "sign": "Sagittarius"
+          },
+          {
+            "deg": 0,
+            "house": 3,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 50.83112838049732,
+            "planet": "Mars",
+            "rasi_index": 1,
+            "sign": "Taurus"
+          },
+          {
+            "deg": 0,
+            "house": 12,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 317.38650477801866,
+            "planet": "Mercury",
+            "rasi_index": 10,
+            "sign": "Aquarius"
+          },
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 353.07654673428556,
+            "planet": "Jupiter",
+            "rasi_index": 11,
+            "sign": "Pisces"
+          },
+          {
+            "deg": 0,
+            "house": 8,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 189.81238472961775,
+            "planet": "Venus",
+            "rasi_index": 6,
+            "sign": "Libra"
+          },
+          {
+            "deg": 0,
+            "house": 4,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 64.52252013890603,
+            "planet": "Saturn",
+            "rasi_index": 2,
+            "sign": "Gemini"
+          },
+          {
+            "deg": 0,
+            "house": 7,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 166.00794751782394,
+            "planet": "Rahu",
+            "rasi_index": 5,
+            "sign": "Virgo"
+          },
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 226.00794751782394,
+            "planet": "Ketu",
+            "rasi_index": 11,
+            "sign": "Pisces"
+          }
+        ]
+      },
+      "D30": {
+        "chart_name": "Trimsamsa Chart (D30)",
+        "planetary_data": [
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 292.3169866472398,
+            "planet": "Lagna",
+            "rasi_index": 9,
+            "sign": "Capricorn"
+          },
+          {
+            "deg": 0,
+            "house": 6,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 81.2893548127345,
+            "planet": "Sun",
+            "rasi_index": 2,
+            "sign": "Gemini"
+          },
+          {
+            "deg": 0,
+            "house": 4,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 1.263292786946323,
+            "planet": "Moon",
+            "rasi_index": 0,
+            "sign": "Aries"
+          },
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 290.8311283804973,
+            "planet": "Mars",
+            "rasi_index": 9,
+            "sign": "Capricorn"
+          },
+          {
+            "deg": 0,
+            "house": 12,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 257.38650477801866,
+            "planet": "Mercury",
+            "rasi_index": 8,
+            "sign": "Sagittarius"
+          },
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 293.07654673428556,
+            "planet": "Jupiter",
+            "rasi_index": 9,
+            "sign": "Capricorn"
+          },
+          {
+            "deg": 0,
+            "house": 2,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 309.81238472961775,
+            "planet": "Venus",
+            "rasi_index": 10,
+            "sign": "Aquarius"
+          },
+          {
+            "deg": 0,
+            "house": 4,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 4.522520138906032,
+            "planet": "Saturn",
+            "rasi_index": 0,
+            "sign": "Aries"
+          },
+          {
+            "deg": 0,
+            "house": 3,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 346.00794751782394,
+            "planet": "Rahu",
+            "rasi_index": 11,
+            "sign": "Pisces"
+          },
+          {
+            "deg": 0,
+            "house": 3,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 226.00794751782394,
+            "planet": "Ketu",
+            "rasi_index": 11,
+            "sign": "Pisces"
+          }
+        ]
+      },
+      "D4": {
+        "chart_name": "Chaturthamsa Chart (D4)",
+        "planetary_data": [
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 292.3169866472398,
+            "planet": "Lagna",
+            "rasi_index": 9,
+            "sign": "Capricorn"
+          },
+          {
+            "deg": 0,
+            "house": 4,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 21.2893548127345,
+            "planet": "Sun",
+            "rasi_index": 0,
+            "sign": "Aries"
+          },
+          {
+            "deg": 0,
+            "house": 12,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 241.26329278694632,
+            "planet": "Moon",
+            "rasi_index": 8,
+            "sign": "Sagittarius"
+          },
+          {
+            "deg": 0,
+            "house": 3,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 350.8311283804973,
+            "planet": "Mars",
+            "rasi_index": 11,
+            "sign": "Pisces"
+          },
+          {
+            "deg": 0,
+            "house": 4,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 17.38650477801869,
+            "planet": "Mercury",
+            "rasi_index": 0,
+            "sign": "Aries"
+          },
+          {
+            "deg": 0,
+            "house": 4,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 23.07654673428557,
+            "planet": "Jupiter",
+            "rasi_index": 0,
+            "sign": "Aries"
+          },
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 279.81238472961775,
+            "planet": "Venus",
+            "rasi_index": 9,
+            "sign": "Capricorn"
+          },
+          {
+            "deg": 0,
+            "house": 6,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 64.52252013890603,
+            "planet": "Saturn",
+            "rasi_index": 2,
+            "sign": "Gemini"
+          },
+          {
+            "deg": 0,
+            "house": 11,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 226.00794751782394,
+            "planet": "Rahu",
+            "rasi_index": 7,
+            "sign": "Scorpio"
+          },
+          {
+            "deg": 0,
+            "house": 5,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 226.00794751782394,
+            "planet": "Ketu",
+            "rasi_index": 1,
+            "sign": "Taurus"
+          }
+        ]
+      },
+      "D40": {
+        "chart_name": "Khavedamsa Chart (D40)",
+        "planetary_data": [
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 352.3169866472398,
+            "planet": "Lagna",
+            "rasi_index": 11,
+            "sign": "Pisces"
+          },
+          {
+            "deg": 0,
+            "house": 6,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 141.2893548127345,
+            "planet": "Sun",
+            "rasi_index": 4,
+            "sign": "Leo"
+          },
+          {
+            "deg": 0,
+            "house": 3,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 31.263292786946323,
+            "planet": "Moon",
+            "rasi_index": 1,
+            "sign": "Taurus"
+          },
+          {
+            "deg": 0,
+            "house": 11,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 290.8311283804973,
+            "planet": "Mars",
+            "rasi_index": 9,
+            "sign": "Capricorn"
+          },
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 347.38650477801866,
+            "planet": "Mercury",
+            "rasi_index": 11,
+            "sign": "Pisces"
+          },
+          {
+            "deg": 0,
+            "house": 2,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 23.07654673428557,
+            "planet": "Jupiter",
+            "rasi_index": 0,
+            "sign": "Aries"
+          },
+          {
+            "deg": 0,
+            "house": 3,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 39.81238472961775,
+            "planet": "Venus",
+            "rasi_index": 1,
+            "sign": "Taurus"
+          },
+          {
+            "deg": 0,
+            "house": 8,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 184.52252013890603,
+            "planet": "Saturn",
+            "rasi_index": 6,
+            "sign": "Libra"
+          },
+          {
+            "deg": 0,
+            "house": 5,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 106.00794751782394,
+            "planet": "Rahu",
+            "rasi_index": 3,
+            "sign": "Cancer"
+          },
+          {
+            "deg": 0,
+            "house": 5,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 226.00794751782394,
+            "planet": "Ketu",
+            "rasi_index": 3,
+            "sign": "Cancer"
+          }
+        ]
+      },
+      "D45": {
+        "chart_name": "Akshavedamsa Chart (D45)",
+        "planetary_data": [
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 292.3169866472398,
+            "planet": "Lagna",
+            "rasi_index": 9,
+            "sign": "Capricorn"
+          },
+          {
+            "deg": 0,
+            "house": 11,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 231.2893548127345,
+            "planet": "Sun",
+            "rasi_index": 7,
+            "sign": "Scorpio"
+          },
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 271.2632927869463,
+            "planet": "Moon",
+            "rasi_index": 9,
+            "sign": "Capricorn"
+          },
+          {
+            "deg": 0,
+            "house": 7,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 110.83112838049732,
+            "planet": "Mars",
+            "rasi_index": 3,
+            "sign": "Cancer"
+          },
+          {
+            "deg": 0,
+            "house": 6,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 77.38650477801869,
+            "planet": "Mercury",
+            "rasi_index": 2,
+            "sign": "Gemini"
+          },
+          {
+            "deg": 0,
+            "house": 2,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 323.07654673428556,
+            "planet": "Jupiter",
+            "rasi_index": 10,
+            "sign": "Aquarius"
+          },
+          {
+            "deg": 0,
+            "house": 6,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 69.81238472961775,
+            "planet": "Venus",
+            "rasi_index": 2,
+            "sign": "Gemini"
+          },
+          {
+            "deg": 0,
+            "house": 6,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 64.52252013890603,
+            "planet": "Saturn",
+            "rasi_index": 2,
+            "sign": "Gemini"
+          },
+          {
+            "deg": 0,
+            "house": 8,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 136.00794751782394,
+            "planet": "Rahu",
+            "rasi_index": 4,
+            "sign": "Leo"
+          },
+          {
+            "deg": 0,
+            "house": 8,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 226.00794751782394,
+            "planet": "Ketu",
+            "rasi_index": 4,
+            "sign": "Leo"
+          }
+        ]
+      },
+      "D5": {
+        "chart_name": "Panchamsa Chart (D5)",
+        "planetary_data": [
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 292.3169866472398,
+            "planet": "Lagna",
+            "rasi_index": 9,
+            "sign": "Capricorn"
+          },
+          {
+            "deg": 0,
+            "house": 6,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 81.2893548127345,
+            "planet": "Sun",
+            "rasi_index": 2,
+            "sign": "Gemini"
+          },
+          {
+            "deg": 0,
+            "house": 4,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 1.263292786946323,
+            "planet": "Moon",
+            "rasi_index": 0,
+            "sign": "Aries"
+          },
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 290.8311283804973,
+            "planet": "Mars",
+            "rasi_index": 9,
+            "sign": "Capricorn"
+          },
+          {
+            "deg": 0,
+            "house": 12,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 257.38650477801866,
+            "planet": "Mercury",
+            "rasi_index": 8,
+            "sign": "Sagittarius"
+          },
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 293.07654673428556,
+            "planet": "Jupiter",
+            "rasi_index": 9,
+            "sign": "Capricorn"
+          },
+          {
+            "deg": 0,
+            "house": 2,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 309.81238472961775,
+            "planet": "Venus",
+            "rasi_index": 10,
+            "sign": "Aquarius"
+          },
+          {
+            "deg": 0,
+            "house": 4,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 4.522520138906032,
+            "planet": "Saturn",
+            "rasi_index": 0,
+            "sign": "Aries"
+          },
+          {
+            "deg": 0,
+            "house": 3,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 346.00794751782394,
+            "planet": "Rahu",
+            "rasi_index": 11,
+            "sign": "Pisces"
+          },
+          {
+            "deg": 0,
+            "house": 3,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 226.00794751782394,
+            "planet": "Ketu",
+            "rasi_index": 11,
+            "sign": "Pisces"
+          }
+        ]
+      },
+      "D6": {
+        "chart_name": "Shashtamsa Chart (D6)",
+        "planetary_data": [
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 322.3169866472398,
+            "planet": "Lagna",
+            "rasi_index": 10,
+            "sign": "Aquarius"
+          },
+          {
+            "deg": 0,
+            "house": 7,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 141.2893548127345,
+            "planet": "Sun",
+            "rasi_index": 4,
+            "sign": "Leo"
+          },
+          {
+            "deg": 0,
+            "house": 3,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 1.263292786946323,
+            "planet": "Moon",
+            "rasi_index": 0,
+            "sign": "Aries"
+          },
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 320.8311283804973,
+            "planet": "Mars",
+            "rasi_index": 10,
+            "sign": "Aquarius"
+          },
+          {
+            "deg": 0,
+            "house": 6,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 107.38650477801869,
+            "planet": "Mercury",
+            "rasi_index": 3,
+            "sign": "Cancer"
+          },
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 323.07654673428556,
+            "planet": "Jupiter",
+            "rasi_index": 10,
+            "sign": "Aquarius"
+          },
+          {
+            "deg": 0,
+            "house": 4,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 39.81238472961775,
+            "planet": "Venus",
+            "rasi_index": 1,
+            "sign": "Taurus"
+          },
+          {
+            "deg": 0,
+            "house": 3,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 4.522520138906032,
+            "planet": "Saturn",
+            "rasi_index": 0,
+            "sign": "Aries"
+          },
+          {
+            "deg": 0,
+            "house": 12,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 286.00794751782394,
+            "planet": "Rahu",
+            "rasi_index": 9,
+            "sign": "Capricorn"
+          },
+          {
+            "deg": 0,
+            "house": 12,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 226.00794751782394,
+            "planet": "Ketu",
+            "rasi_index": 9,
+            "sign": "Capricorn"
+          }
+        ]
+      },
+      "D60": {
+        "chart_name": "Shashtyamsa Chart (D60)",
+        "planetary_data": [
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 352.3169866472398,
+            "planet": "Lagna",
+            "rasi_index": 11,
+            "sign": "Pisces"
+          },
+          {
+            "deg": 0,
+            "house": 2,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 21.2893548127345,
+            "planet": "Sun",
+            "rasi_index": 0,
+            "sign": "Aries"
+          },
+          {
+            "deg": 0,
+            "house": 12,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 301.2632927869463,
+            "planet": "Moon",
+            "rasi_index": 10,
+            "sign": "Aquarius"
+          },
+          {
+            "deg": 0,
+            "house": 12,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 320.8311283804973,
+            "planet": "Mars",
+            "rasi_index": 10,
+            "sign": "Aquarius"
+          },
+          {
+            "deg": 0,
+            "house": 6,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 137.3865047780187,
+            "planet": "Mercury",
+            "rasi_index": 4,
+            "sign": "Leo"
+          },
+          {
+            "deg": 0,
+            "house": 3,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 53.07654673428557,
+            "planet": "Jupiter",
+            "rasi_index": 1,
+            "sign": "Taurus"
+          },
+          {
+            "deg": 0,
+            "house": 3,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 39.81238472961775,
+            "planet": "Venus",
+            "rasi_index": 1,
+            "sign": "Taurus"
+          },
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 334.52252013890603,
+            "planet": "Saturn",
+            "rasi_index": 11,
+            "sign": "Pisces"
+          },
+          {
+            "deg": 0,
+            "house": 11,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 286.00794751782394,
+            "planet": "Rahu",
+            "rasi_index": 9,
+            "sign": "Capricorn"
+          },
+          {
+            "deg": 0,
+            "house": 5,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 226.00794751782394,
+            "planet": "Ketu",
+            "rasi_index": 3,
+            "sign": "Cancer"
+          }
+        ]
+      },
+      "D7": {
+        "chart_name": "Saptamsa Chart (D7)",
+        "planetary_data": [
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 82.3169866472398,
+            "planet": "Lagna",
+            "rasi_index": 2,
+            "sign": "Gemini"
+          },
+          {
+            "deg": 0,
+            "house": 9,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 321.2893548127345,
+            "planet": "Sun",
+            "rasi_index": 10,
+            "sign": "Aquarius"
+          },
+          {
+            "deg": 0,
+            "house": 7,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 241.26329278694632,
+            "planet": "Moon",
+            "rasi_index": 8,
+            "sign": "Sagittarius"
+          },
+          {
+            "deg": 0,
+            "house": 2,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 110.83112838049732,
+            "planet": "Mars",
+            "rasi_index": 3,
+            "sign": "Cancer"
+          },
+          {
+            "deg": 0,
+            "house": 9,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 317.38650477801866,
+            "planet": "Mercury",
+            "rasi_index": 10,
+            "sign": "Aquarius"
+          },
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 83.07654673428557,
+            "planet": "Jupiter",
+            "rasi_index": 2,
+            "sign": "Gemini"
+          },
+          {
+            "deg": 0,
+            "house": 7,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 249.81238472961775,
+            "planet": "Venus",
+            "rasi_index": 8,
+            "sign": "Sagittarius"
+          },
+          {
+            "deg": 0,
+            "house": 2,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 94.52252013890603,
+            "planet": "Saturn",
+            "rasi_index": 3,
+            "sign": "Cancer"
+          },
+          {
+            "deg": 0,
+            "house": 9,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 316.00794751782394,
+            "planet": "Rahu",
+            "rasi_index": 10,
+            "sign": "Aquarius"
+          },
+          {
+            "deg": 0,
+            "house": 3,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 226.00794751782394,
+            "planet": "Ketu",
+            "rasi_index": 4,
+            "sign": "Leo"
+          }
+        ]
+      },
+      "D8": {
+        "chart_name": "Ashtamsa Chart (D8)",
+        "planetary_data": [
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 172.3169866472398,
+            "planet": "Lagna",
+            "rasi_index": 5,
+            "sign": "Virgo"
+          },
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 171.2893548127345,
+            "planet": "Sun",
+            "rasi_index": 5,
+            "sign": "Virgo"
+          },
+          {
+            "deg": 0,
+            "house": 4,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 241.26329278694632,
+            "planet": "Moon",
+            "rasi_index": 8,
+            "sign": "Sagittarius"
+          },
+          {
+            "deg": 0,
+            "house": 9,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 50.83112838049732,
+            "planet": "Mars",
+            "rasi_index": 1,
+            "sign": "Taurus"
+          },
+          {
+            "deg": 0,
+            "house": 12,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 137.3865047780187,
+            "planet": "Mercury",
+            "rasi_index": 4,
+            "sign": "Leo"
+          },
+          {
+            "deg": 0,
+            "house": 2,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 203.07654673428556,
+            "planet": "Jupiter",
+            "rasi_index": 6,
+            "sign": "Libra"
+          },
+          {
+            "deg": 0,
+            "house": 10,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 69.81238472961775,
+            "planet": "Venus",
+            "rasi_index": 2,
+            "sign": "Gemini"
+          },
+          {
+            "deg": 0,
+            "house": 5,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 274.52252013890603,
+            "planet": "Saturn",
+            "rasi_index": 9,
+            "sign": "Capricorn"
+          },
+          {
+            "deg": 0,
+            "house": 4,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 256.00794751782394,
+            "planet": "Rahu",
+            "rasi_index": 8,
+            "sign": "Sagittarius"
+          },
+          {
+            "deg": 0,
+            "house": 4,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 226.00794751782394,
+            "planet": "Ketu",
+            "rasi_index": 8,
+            "sign": "Sagittarius"
+          }
+        ]
+      },
+      "D9": {
+        "chart_name": "Navamsa Chart (D9)",
+        "planetary_data": [
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 292.3169866472398,
+            "planet": "Lagna",
+            "rasi_index": 9,
+            "sign": "Capricorn"
+          },
+          {
+            "deg": 0,
+            "house": 4,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 21.2893548127345,
+            "planet": "Sun",
+            "rasi_index": 0,
+            "sign": "Aries"
+          },
+          {
+            "deg": 0,
+            "house": 4,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 1.263292786946323,
+            "planet": "Moon",
+            "rasi_index": 0,
+            "sign": "Aries"
+          },
+          {
+            "deg": 0,
+            "house": 7,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 110.83112838049732,
+            "planet": "Mars",
+            "rasi_index": 3,
+            "sign": "Cancer"
+          },
+          {
+            "deg": 0,
+            "house": 3,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 347.38650477801866,
+            "planet": "Mercury",
+            "rasi_index": 11,
+            "sign": "Pisces"
+          },
+          {
+            "deg": 0,
+            "house": 1,
+            "is_retrograde": false,
+            "is_stationary": false,
+            "longitude": 293.07654673428556,
+            "planet": "Jupiter",
+            "rasi_index": 9,
+            "sign": "Capricorn"
+          },
+          {
+            "deg": 0,
+            "house": 12,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 249.81238472961775,
+            "planet": "Venus",
+            "rasi_index": 8,
+            "sign": "Sagittarius"
+          },
+          {
+            "deg": 0,
+            "house": 11,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 214.52252013890603,
+            "planet": "Saturn",
+            "rasi_index": 7,
+            "sign": "Scorpio"
+          },
+          {
+            "deg": 0,
+            "house": 5,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 46.00794751782394,
+            "planet": "Rahu",
+            "rasi_index": 1,
+            "sign": "Taurus"
+          },
+          {
+            "deg": 0,
+            "house": 11,
+            "is_retrograde": true,
+            "is_stationary": false,
+            "longitude": 226.00794751782394,
+            "planet": "Ketu",
+            "rasi_index": 7,
+            "sign": "Scorpio"
+          }
+        ]
+      }
+    }
+  },
+  "metadata": {
+    "ayanamsa": "LAHIRI",
+    "ayanamsa_value": 291.3454102086981,
+    "dob": "08/11/2002",
+    "export_date": "2026-01-08T09:33:01.386404",
+    "gender": "Male",
+    "karana": "Vishti",
+    "latitude": 12.9716,
+    "longitude": 77.5946,
+    "nakshatra": "Mula",
+    "nakshatra_pada": 1,
+    "name": "Amogh Bharadwaj",
+    "pob": "Bangalore, India",
+    "rashi": "Sagittarius",
+    "sunrise": "06:16:20",
+    "timezone": 5.5,
+    "tithi": "Chaturthi",
+    "tob": "00:12",
+    "yoga": "Sukarma"
+  },
+  "status": "success",
+  "version": "2.0-synchronized"
+}

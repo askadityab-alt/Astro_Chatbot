@@ -1,0 +1,84 @@
+=== ASTRO CHATBOT SESSION LOG ===
+Session ID: 20260109_093112
+Start Time: 2026-01-09 09:31:12
+==================================================
+
+[2026-01-09 09:31:12] System: Session started
+[2026-01-09 09:31:29] User: Will I get a promotion in my career next month?
+[2026-01-09 09:31:29] Bot: I've detected this relates to **D-10 (D-10)**.
+You're asking about the period from **February 01 to February 28, 2026**.
+
+**Rashi Chart Analysis:**
+✓ Chart data loaded successfully
+✓ 2016 D1 rules available
+✓ 9 planetary placements matched with rules
+✓ 0 placements relevant to your domain
+
+**Sample Rashi Rule Effect:**
+Rule: Sun Direct in Libra in 4th House (D1 Rashi)
+Effect: Planetary Role:
+Sun represents authority, vitality, ego, leadership, self-expression.
+
+Sign Expression:
+In Libra, the planet expresses through air element and movable modality, shaping how its energy manifests.
+
+Life Area Affected:
+This placement influences mother, domestic happiness, residence, property, vehicles, emotional security, and inner peace.
+
+Resulting Effect:
+Because Sun operates through the qualities of Libra in this house, the native experiences these life areas in a manner consistent with the planet’s nature and the sign’s temperament. Direct motion allows results to manifest in a more external, progressive, and straightforward manner. Final outcomes depend on planetary strength, dignity, aspects, conjunctions, functional lordship, and dasha activation. This Rashi placement forms the foundation upon which all divisional charts refine results.
+
+**Bhava Chart Analysis:**
+✓ Bhava chart data loaded successfully
+✓ 168 Bhava Chalit rules available
+✓ 18 planetary placements in bhavas matched
+✓ 18 placements relevant to your domain
+
+**Sample Bhava Rule Effect:**
+Rule: Jupiter Direct in 1th Bhava (Bhava Chalit)
+Effect: Planetary Role:
+Jupiter represents wisdom, growth, dharma, guidance, expansion.
+
+Life Area Affected:
+In the Bhava Chalit chart, this placement directly governs physical body, appearance, personality, vitality, health, and overall life direction at the level of concrete life events.
+
+Resulting Effect:
+The native experiences tangible outcomes in these areas based on the planet’s nature. Direct motion supports timely and outward expression of results. Bhava Chalit results override sign-based placement for event timing and manifestation, while still relying on Rashi strength. Final outcomes depend on aspects, conjunctions, lordship, and dashas.
+
+**Bhava Bala Analysis:**
+✓ 12 bhavas analyzed for strength
+✓ Strong Bhavas: 0
+✓ Moderate Bhavas: 6
+✓ Weak Bhavas: 6
+For your query about D-10 (D-10), the relevant houses are: House 10 (weak).
+
+**Varga Chart Analysis (D-10):**
+✓ Varga chart data loaded successfully
+✓ 2016 rules available for this divisional chart
+✓ 9 planetary placements matched with rules
+
+**Sample Varga Rule Effect:**
+Rule: Sun Direct in Taurus in 8th House (D10_Dasamsha)
+Effect: Planetary Role:
+Sun represents authority, vitality, ego, leadership.
+
+Sign Expression:
+In Taurus, the planet expresses through earth element and fixed modality.
+
+Life Vertical of D10_Dasamsha:
+This divisional chart specifically refines matters related to career, profession, status, and achievements.
+
+House Activation:
+In the 8th house, this placement affects longevity and transformation within the context of career, profession, status, and achievements.
+
+Resulting Effect:
+The planet influences this area according to its nature and sign-based expression. Direct motion allows clearer and more externalized manifestation. This varga result manifests only to the extent promised by the Rashi (D1) and Bhava Chalit charts.
+
+**Key Planet Placements:**
+- Sun Direct in Taurus in 8th House
+- Moon Direct in Sagittarius in 3rd House
+- Mars Direct in Scorpio in 2nd House
+
+**Astrological Guidance:**
+
+The conjunction of favorable planets suggests that your efforts will bear fruit. Pay attention to opportunities around the full moon.

@@ -1,0 +1,15 @@
+[Client] 
+   │ HTTP (async)
+   ▼
+Load Balancer
+   │
+   ▼
+[FastAPI / async Flask instances]   ← stateless, handle auth & request parsing
+   │
+   ├─▶ [Redis] – store session data, cache analysis results
+   │
+   └─▶ [Task Queue (e.g., Celery + RabbitMQ)]
+          │
+          ├─▶ [Worker Pool] – run Rashi, Bhava, Varga engines (CPU‑bound)
+          │
+          └─▶ [Inference Workers] – run your own LLM model (GPU‑enabled)

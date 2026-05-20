@@ -1,0 +1,49 @@
+=== RULE ENGINE LOG ===
+Session ID: 20260108_121049
+Start Time: 2026-01-08 12:10:49
+==================================================
+
+[2026-01-08 12:10:49] Session initialized
+[2026-01-08 12:11:07] Domain detection for question: 'Will I get a promotion in the coming week'
+  - Detected D-10 (Dasamsha) via keyword: 'promotion'
+  - Detected D-8 (Ashtamsha) via keyword: 'will'
+Primary domain selected: D-10 - D-10 (confidence: 1.0)
+
+[2026-01-08 12:11:10] Time window detection for question: 'Will I get a promotion in the coming week'
+Detected time pattern: 'coming week' -> next_week
+Time window: 2026-01-12 to 2026-01-18
+
+[2026-01-08 12:11:28] Domain detection for question: 'How will my health be this year?'
+  - Detected D-6 (Shashtamsha) via keyword: 'health'
+  - Detected D-8 (Ashtamsha) via keyword: 'will'
+  - Detected D-13 (D-13) via Varga keyword: 'this'
+  - Detected D-14 (D-14) via Varga keyword: 'this'
+Primary domain selected: D-6 - D-6 (confidence: 1.0)
+
+[2026-01-08 12:11:28] Time window detection for question: 'How will my health be this year?'
+Detected time pattern: 'this year' -> this_year
+Time window: 2026-01-01 to 2026-12-31
+
+[2026-01-08 12:11:49] Domain detection for question: 'Should I invest in property in 2024?'
+  - Detected D-4 (Chaturthamsa) via keyword: 'property'
+Primary domain selected: D-4 - D-4 (confidence: 1.0)
+
+[2026-01-08 12:11:49] Time window detection for question: 'Should I invest in property in 2024?'
+Detected specific year: 2024
+Time window: 2024-01-01 to 2024-12-31
+
+[2026-01-08 12:12:05] Domain detection for question: 'What about my finances on August 15?'
+No specific domain detected.
+
+[2026-01-08 12:12:05] Time window detection for question: 'What about my finances on August 15?'
+Detected date pattern: 'august 15' -> 2026-08-15
+
+[2026-01-08 12:20:20] Domain detection for question: 'Will I travel abroad next month?'
+  - Detected D-16 (Shodashamsha) via keyword: 'travel'
+  - Detected D-8 (Ashtamsha) via keyword: 'will'
+Primary domain selected: D-16 - D-16 (confidence: 1.0)
+
+[2026-01-08 12:20:20] Time window detection for question: 'Will I travel abroad next month?'
+Detected time pattern: 'next month' -> next_month
+Time window: 2026-02-01 to 2026-02-28
+

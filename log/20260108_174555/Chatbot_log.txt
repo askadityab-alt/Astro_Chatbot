@@ -1,0 +1,56 @@
+=== ASTRO CHATBOT SESSION LOG ===
+Session ID: 20260108_174555
+Start Time: 2026-01-08 17:45:55
+==================================================
+
+[2026-01-08 17:45:55] System: Session started
+[2026-01-08 17:46:13] User: Should I buy property this year?
+[2026-01-08 17:46:13] Bot: I've detected this relates to **D-4 (D-4)**.
+You're asking about the period from **January 01 to December 31, 2026**.
+
+**Rashi Chart Analysis:**
+✓ Chart data loaded successfully
+✓ 2016 D1 rules available
+✓ 9 planetary placements matched with rules
+✓ 3 placements relevant to your domain
+
+**Sample Rashi Rule Effect:**
+Rule: Sun Direct in Libra in 4th House (D1 Rashi)
+Effect: Planetary Role:
+Sun represents authority, vitality, ego, leadership, self-expression.
+
+Sign Expression:
+In Libra, the planet expresses through air element and movable modality, shaping how its energy manifests.
+
+Life Area Affected:
+This placement influences mother, domestic happiness, residence, property, vehicles, emotional security, and inner peace.
+
+Resulting Effect:
+Because Sun operates through the qualities of Libra in this house, the native experiences these life areas in a manner consistent with the planet’s nature and the sign’s temperament. Direct motion allows results to manifest in a more external, progressive, and straightforward manner. Final outcomes depend on planetary strength, dignity, aspects, conjunctions, functional lordship, and dasha activation. This Rashi placement forms the foundation upon which all divisional charts refine results.
+
+**Bhava Chart Analysis:**
+✓ Bhava chart data loaded successfully
+✓ 168 Bhava Chalit rules available
+✓ 18 planetary placements in bhavas matched
+✓ 18 placements relevant to your domain
+
+**Sample Bhava Rule Effect:**
+Rule: Jupiter Direct in 1th Bhava (Bhava Chalit)
+Effect: Planetary Role:
+Jupiter represents wisdom, growth, dharma, guidance, expansion.
+
+Life Area Affected:
+In the Bhava Chalit chart, this placement directly governs physical body, appearance, personality, vitality, health, and overall life direction at the level of concrete life events.
+
+Resulting Effect:
+The native experiences tangible outcomes in these areas based on the planet’s nature. Direct motion supports timely and outward expression of results. Bhava Chalit results override sign-based placement for event timing and manifestation, while still relying on Rashi strength. Final outcomes depend on aspects, conjunctions, lordship, and dashas.
+
+**Bhava Bala Analysis:**
+⚠️ Bhava bala analysis not available
+
+**Varga Chart Analysis:**
+⚠️ Varga chart analysis not available
+
+**Astrological Guidance:**
+
+Your Bhava Chalit chart configuration provides insights into how planetary energies manifest in your daily life.

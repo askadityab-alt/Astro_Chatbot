@@ -1,0 +1,173 @@
+=== ASTRO CHATBOT SESSION LOG ===
+Session ID: 20260109_142901
+Start Time: 2026-01-09 14:29:01
+==================================================
+
+[2026-01-09 14:29:01] System: Session started
+[2026-01-09 14:29:22] User: Tell me about my finances on 15th August
+[2026-01-09 14:29:24] Bot: You're asking about **August 15, 2026**.
+
+**Shadbala Analysis:**
+✓ Planets Analyzed: 7
+✓ Rules Matched: 7
+
+**Planet Strengths (Rupas):**
+  - Venus: 6.12 (Adequate)
+  - Jupiter: 5.51 (Weak)
+  - Mercury: 5.46 (Weak)
+  - Moon: 4.79 (Very weak)
+  - Saturn: 4.18 (Very weak)
+
+**Key Shadbala Insights:**
+
+**Dasha Analysis:**
+✓ Nakshatra: Mula
+✓ Current Dasha Sequence:
+  - Mahadasha: Venus
+  - Bhukti: Mercury
+  - Pratyantar: Mars
+  - Sookshma: Rahu
+  - Prana: Jupiter
+✓ Rules Matched: 4
+
+**Dasha Rule Effects by Level:**
+  **Mahadasha** (Venus):
+  Nakshatra Foundation:
+Mula sets the subconscious life theme of root destruction, liberation.
+
+Dasha Level Context:
+The Mahadasha represents the major life agenda and dominant karmic theme.
+
+Dasha Lord Activation:
+Venus activates themes of relationships, pleasure, values at this level.
+
+Resulting Effect:
+When Venus operates at the Mahadasha level under the influence of Mula, life events, mental focus, or external circumstances express through root destruction, liberation combined with relationships, pleasure, values. Lower dasha levels refine timing and intensity, while higher levels set the scope of results.
+
+Interpretation Rule:
+Final outcomes depend on Rashi (D1) promise, Bhava Chalit manifestation, planetary strength (Shadbala), and house support (Ashtakavarga & Bhava Bala).
+
+  **Pratyantar** (Mars):
+  Nakshatra Foundation:
+Mula sets the subconscious life theme of root destruction, liberation.
+
+Dasha Level Context:
+The Pratyantar represents the event-level activation within the sub-period.
+
+Dasha Lord Activation:
+Mars activates themes of action, courage, conflict at this level.
+
+Resulting Effect:
+When Mars operates at the Pratyantar level under the influence of Mula, life events, mental focus, or external circumstances express through root destruction, liberation combined with action, courage, conflict. Lower dasha levels refine timing and intensity, while higher levels set the scope of results.
+
+Interpretation Rule:
+Final outcomes depend on Rashi (D1) promise, Bhava Chalit manifestation, planetary strength (Shadbala), and house support (Ashtakavarga & Bhava Bala).
+
+  **Sookshma** (Rahu):
+  Nakshatra Foundation:
+Mula sets the subconscious life theme of root destruction, liberation.
+
+Dasha Level Context:
+The Sookshma represents the subtle psychological and situational trigger.
+
+Dasha Lord Activation:
+Rahu activates themes of ambition, obsession, disruption at this level.
+
+Resulting Effect:
+When Rahu operates at the Sookshma level under the influence of Mula, life events, mental focus, or external circumstances express through root destruction, liberation combined with ambition, obsession, disruption. Lower dasha levels refine timing and intensity, while higher levels set the scope of results.
+
+Interpretation Rule:
+Final outcomes depend on Rashi (D1) promise, Bhava Chalit manifestation, planetary strength (Shadbala), and house support (Ashtakavarga & Bhava Bala).
+
+  **Prana** (Jupiter):
+  Nakshatra Foundation:
+Mula sets the subconscious life theme of root destruction, liberation.
+
+Dasha Level Context:
+The Prana represents the immediate timing spark and final activation.
+
+Dasha Lord Activation:
+Jupiter activates themes of growth, wisdom, expansion at this level.
+
+Resulting Effect:
+When Jupiter operates at the Prana level under the influence of Mula, life events, mental focus, or external circumstances express through root destruction, liberation combined with growth, wisdom, expansion. Lower dasha levels refine timing and intensity, while higher levels set the scope of results.
+
+Interpretation Rule:
+Final outcomes depend on Rashi (D1) promise, Bhava Chalit manifestation, planetary strength (Shadbala), and house support (Ashtakavarga & Bhava Bala).
+
+
+**Primary Dasha Effect (Mahadasha):**
+Nakshatra Foundation:
+Mula sets the subconscious life theme of root destruction, liberation.
+
+Dasha Level Context:
+The Mahadasha represents the major life agenda and dominant karmic theme.
+
+Dasha Lord Activation:
+Venus activates themes of relationships, pleasure, values at this level.
+
+Resulting Effect:
+When Venus operates at the Mahadasha level under the influence of Mula, life events, mental focus, or external circumstances express through root destruction, liberation combined with relationships, pleasure, values. Lower dasha levels refine timing and intensity, while higher levels set the scope of results.
+
+Interpretation Rule:
+Final outcomes depend on Rashi (D1) promise, Bhava Chalit manifestation, planetary strength (Shadbala), and house support (Ashtakavarga & Bhava Bala).
+
+**Ashtakvarga Analysis:**
+✓ Planets Analyzed: 7
+
+**Planetary Strengths:**
+  - Jupiter: Excellent
+  - Mars: Excellent
+  - Mercury: Excellent
+  - Moon: Excellent
+  - Saturn: Moderate
+  - Sun: Good
+  - Venus: Good
+
+**Rashi Chart Analysis:**
+✓ Chart data loaded successfully
+✓ 2016 D1 rules available
+✓ 9 planetary placements matched with rules
+
+**Sample Rashi Rule Effect:**
+Rule: Sun Direct in Libra in 4th House (D1 Rashi)
+Effect: Planetary Role:
+Sun represents authority, vitality, ego, leadership, self-expression.
+
+Sign Expression:
+In Libra, the planet expresses through air element and movable modality, shaping how its energy manifests.
+
+Life Area Affected:
+This placement influences mother, domestic happiness, residence, property, vehicles, emotional security, and inner peace.
+
+Resulting Effect:
+Because Sun operates through the qualities of Libra in this house, the native experiences these life areas in a manner consistent with the planet’s nature and the sign’s temperament. Direct motion allows results to manifest in a more external, progressive, and straightforward manner. Final outcomes depend on planetary strength, dignity, aspects, conjunctions, functional lordship, and dasha activation. This Rashi placement forms the foundation upon which all divisional charts refine results.
+
+**Bhava Chart Analysis:**
+✓ Bhava chart data loaded successfully
+✓ 168 Bhava Chalit rules available
+✓ 18 planetary placements in bhavas matched
+
+**Sample Bhava Rule Effect:**
+Rule: Jupiter Direct in 1th Bhava (Bhava Chalit)
+Effect: Planetary Role:
+Jupiter represents wisdom, growth, dharma, guidance, expansion.
+
+Life Area Affected:
+In the Bhava Chalit chart, this placement directly governs physical body, appearance, personality, vitality, health, and overall life direction at the level of concrete life events.
+
+Resulting Effect:
+The native experiences tangible outcomes in these areas based on the planet’s nature. Direct motion supports timely and outward expression of results. Bhava Chalit results override sign-based placement for event timing and manifestation, while still relying on Rashi strength. Final outcomes depend on aspects, conjunctions, lordship, and dashas.
+
+**Bhava Bala Analysis:**
+✓ 12 bhavas analyzed for strength
+✓ Strong Bhavas: 0
+✓ Moderate Bhavas: 6
+✓ Weak Bhavas: 6
+
+**Varga Chart Analysis:**
+⚠️ Varga chart analysis incomplete: No domain specified
+
+**Astrological Guidance:**
+
+Your current dasha period shows favorable conditions for the matter in question.

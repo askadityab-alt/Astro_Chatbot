@@ -1,0 +1,16 @@
+=== RULE ENGINE LOG ===
+Session ID: 20260108_130944
+Start Time: 2026-01-08 13:09:44
+==================================================
+
+[2026-01-08 13:09:44] Session initialized
+[2026-01-08 13:10:12] Domain detection for question: 'Will I get a promotion in the coming week?'
+  - Detected D-10 (Dasamsha) via keyword: 'promotion'
+  - Detected D-8 (Ashtamsha) via keyword: 'will'
+Primary domain selected: D-10 - D-10 (confidence: 1.0)
+
+[2026-01-08 13:10:12] Time window detection for question: 'Will I get a promotion in the coming week?'
+Detected time pattern: 'coming week' -> next_week
+Time window: 2026-01-12 to 2026-01-18
+
+[2026-01-08 13:10:12] Rashi chart analysis completed: 0 rules matched
